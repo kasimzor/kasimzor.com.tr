@@ -1,0 +1,18 @@
+---
+title: ""
+page-layout: article
+---
+
+:::: profile-card
+## CURRICULUM VITAE {.text-center}
+
+::: {.text-center style="margin-top: 20px;"}
+<iframe src="cv.pdf" width="100%" height="850px" style="border: 2px solid #225B34; border-radius: 8px;">
+
+Tarayıcınız PDF görüntülemeyi desteklemiyor. <a href="cv.pdf">CV'yi buradan indirebilirsiniz.</a>
+
+</iframe>
+
+<br> [Download English CV (PDF)](cv.pdf){.btn .btn-outline-dark style="margin-top: 15px;" download="Kasim_Zor_CV.pdf"}
+:::
+::::

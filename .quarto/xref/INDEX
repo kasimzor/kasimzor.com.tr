@@ -1,0 +1,26 @@
+{
+  "index.qmd": {
+    "index.html": "fee5fd19"
+  },
+  "about.qmd": {
+    "about.html": "1d72e189"
+  },
+  "courses.qmd": {
+    "courses.html": "5037a189"
+  },
+  "contact.qmd": {
+    "contact.html": "d8c334bd"
+  },
+  "projects.qmd": {
+    "projects.html": "73395cdb"
+  },
+  "publications.qmd": {
+    "publications.html": "9083918e"
+  },
+  "cv.qmd": {
+    "cv.html": "569d35b6"
+  },
+  "yzz201.qmd": {
+    "yzz201.html": "5f5d111d"
+  }
+}

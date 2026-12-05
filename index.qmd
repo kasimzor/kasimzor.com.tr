@@ -1,0 +1,29 @@
+---
+title: ""
+page-layout: article
+---
+
+::: {.profile-card}
+:::: {.columns style="align-items: center;"}
+
+::: {.column width="38%" style="text-align: center; padding-right: 15px;"}
+![](images/profil.jpg){width="210px" style="border-radius: 10px; margin-bottom: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.12);"}
+
+### Kasım Zor
+<p style="text-align: center; font-size: 0.92em; color: #4A5D50; margin-bottom: 15px;">
+<strong>Electrical and Electronic Engineer, PhD</strong>
+</p>
+
+[Read More](about.qmd){.btn .btn-outline-dark}
+:::
+
+::: {.column width="62%" style="font-size: 1.02em; line-height: 1.75; text-align: justify; padding-left: 15px;"}
+Dr Kasım Zor is an Associate Professor in the Department of Artificial Intelligence and Machine Learning at Çukurova University and a Visiting Associate Professor in the Department of Electrical and Electronic Engineering at AAT Science and Technology University.
+
+His work is positioned at the intersection of electrical energy and power systems, renewable energy systems, and machine learning, with a strong focus on data-driven modelling and forecasting in modern energy infrastructures.
+
+He is a senior member of the IEEE and a member of the International Institute of Forecasters, and has taken part in funded research projects that apply artificial intelligence and machine learning to problems in electrical energy and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.
+:::
+
+::::
+:::

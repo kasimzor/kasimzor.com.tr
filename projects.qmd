@@ -1,0 +1,40 @@
+---
+title: ""
+page-layout: article
+---
+
+::: {.profile-card}
+## PROJECTS {.text-center}
+
+### International Projects
+
+| Project | Role | Budget | Period |
+| :--- | :--- | :--- | :--- |
+| **PyPSA meets Africa and PyPSA-Earth**<br>*Python for Power System Analysis (open-source energy system modelling)* | Western Asia Coordinator | — | 2021–2022 |
+
+<br>
+
+### TÜBİTAK Projects
+
+| Project | Role | Budget | Period |
+| :--- | :--- | :--- | :--- |
+| **Developing a Software Program to Determine the Optimum Capacity Rating for Unlicensed Electricity Generation in Cogeneration and Trigeneration Power Plants Driven by Gas Engines**<br>*TÜBİTAK 3001, Grant No. 113E769* | Scholar | ₺32,764.77<br>*(≈ €11,300)* | 2014–2015 |
+
+<br>
+
+### Scientific Research Projects
+
+| Project | Role | Budget | Period |
+| :--- | :--- | :--- | :--- |
+| **Research and Development of Very Short-Term Electric Load Forecasting Models Using Machine Learning-Based Algorithms for Prosumers**<br>*Adana Alparslan Türkeş Science and Technology University, Grant No. 24103005* | Principal Investigator | ₺65,000.00<br>*(≈ €1,860)* | 2024–2025 |
+| **Detection of Non-Technical Losses in Electric Distribution Systems by Using Data Analytics and Machine Learning Methods**<br>*Adana Alparslan Türkeş Science and Technology University, Grant No. 21103013* | Principal Investigator | ₺20,000.00<br>*(≈ €1,950)* | 2021–2024 |
+| **Implementation of Short-Term Reactive Power Forecasting Using Artificial Intelligence-Based Techniques for a Nonindustrial Large Building Complex**<br>*Adana Alparslan Türkeş Science and Technology University, Grant No. 19103012* | Principal Investigator | ₺25,000.00<br>*(≈ €3,920)* | 2019–2021 |
+| **Electric Demand Prediction: Data Acquisition, Implementation of ANN and User Interface Design**<br>*Çukurova University, Grant No. FBA-2017-8252* | Researcher | ₺25,990.07<br>*(≈ €6,430)* | 2017–2019 |
+| **Very Short-Term Forecasting of a Household Electrical Energy Consumption**<br>*Çukurova University, Grant No. FBA-2017-9344* | Researcher | ₺11,999.99<br>*(≈ €2,970)* | 2017–2018 |
+| **Developing a Software Program to Determine the Optimum Capacity Rating of Cogeneration and Trigeneration Plants Driven by Gas Engines**<br>*Çukurova University, Grant No. FYL-2014-2351* | Researcher | ₺5,948.01<br>*(≈ €2,050)* | 2014–2015 |
+
+<p style="font-size: 0.88em; color: #4A5D50; margin-top: 15px;">
+<em>* Euro equivalents are approximate, converted at the EUR/TRY rate of 1 July of the project start year.</em>
+</p>
+
+:::
