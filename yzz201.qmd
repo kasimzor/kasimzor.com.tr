@@ -6,39 +6,38 @@ page-layout: article
 ::: {.profile-card}
 
 <div style="text-align: center;">
-  <h2>YZZ201 - Differential Equations (Autumn Term)</h2>
+  <img src="Logo_CU.png" alt="Çukurova University" style="width: 150px; height: auto; margin-bottom: 10px;">
   <p style="text-align: center; line-height: 1.7; margin-top: 10px; margin-bottom: 15px;">
-    <strong>Department of Artificial Intelligence and Machine Learning</strong><br>
-    <em>Faculty of Arts and Sciences</em>
+    <strong>FACULTY OF ARTS AND SCIENCES</strong><br>
+    <strong>DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING</strong>
   </p>
-  <img src="Logo_CU.png" alt="Çukurova University" style="width: 110px; height: auto; margin-bottom: 10px;">
+  <h2>YZZ201 - DIFFERENTIAL EQUATIONS</h2>
 </div>
 
 :::
 
-
-
 ---
+
+::: {style="text-align: justify;"}
 
 ### Course Information
 
-* **Venue:** Class Z3, Department Floor, Annex Building, Faculty of Arts and Sciences
-* **Date&Time:** 09:15-12:00 on Thursdays
-* **Objectives:** This course covers differential equations (DEs) and their applications in artificial intelligence, machine learning, and engineering disciplines.
-* **Textbook:** David V. Kalbaugh, *Differential Equations for Engineers: The Essentials*, 1st Ed., CRC Press, 2018.
-* **Auxiliary Sources:** 
+- **Venue:** Class Z3, Department Floor, Annex Building, Faculty of Arts and Sciences
+- **Date&Time:** 09:15-12:00 on Thursdays
+- **Objectives:** This course covers differential equations (DEs) and their applications in artificial intelligence, machine learning, and engineering disciplines.
+- **Textbook:** David V. Kalbaugh, *Differential Equations for Engineers: The Essentials*, 1st Ed., CRC Press, 2018.
+- **Auxiliary Sources:**
   - Joakim Sundnes, *Solving Ordinary Differential Equations in Python*, 1st Ed., Springer, 2024.
   - Karline Soetaert, Jeff Cash, and Francesca Mazzia, *Solving Differential Equations in R*, 1st Ed., Springer 2012.
   - Clemens Heitzinger, *Algorithms with JULIA: Optimisation, Machine Learning, and Differential Equations Using the JULIA Language*, 1st Ed., Springer, 2022.
-  - Christian Constanda, Differential Equations: A Primer for Scientists and Engineers, 2nd Ed., Springer, 2017.
+  - Christian Constanda, *Differential Equations: A Primer for Scientists and Engineers*, 2nd Ed., Springer, 2017.
   - Dennis G. Zill, *Advanced Engineering Mathematics*, 6th Ed., Jones & Bartlett Learning, 2018.
   - William E. Boyce, Richard C. Diprima, and Douglas B. Meade, *Elementary Differential Equations and Boundary Value Problems*, 11th Ed., Wiley, 2017.
   - Brent J. Lewis, E. Nihan Onder, and Andrew A. Prudil, *Advanced Mathematics for Engineering Students: The Essential Toolbox*, 1st Ed., Elsevier, 2022.
   - Ricky T. Q. Chen, Yulia Rubanova, Jesse Bettencourt, and David Duvenaud, *Neural Ordinary Differential Equations*, Advances in Neural Information Processing Systems (NeurIPS), 2018.
   - Christopher Rackauckas, *SciML Book: Parallel Computing and Scientific Machine Learning*, MIT (open access, online), 2020.
-
-* **Contents:** Introduction to DEs, First-Order Ordinary Differential Equations (ODEs), Second-Order Linear ODEs, Higher-Order Linear ODEs, The Laplace Transform, Systems of First-Order ODEs, Partial DEs and Series Solutions, Applications in AI&ML: Neural ODEs and Gradient Flow.
-* **Learning Outcomes:** Upon successful completion of this course, students will be able to:
+- **Contents:** Introduction to DEs, First-Order Ordinary Differential Equations (ODEs), Second-Order Linear ODEs, Higher-Order Linear ODEs, The Laplace Transform, Systems of First-Order ODEs, Partial DEs and Series Solutions, Applications in AI&ML: Neural ODEs and Gradient Flow.
+- **Learning Outcomes:** Upon successful completion of this course, students will be able to:
   - Classify differential equations by order, linearity, and type (ordinary vs. partial), and identify the appropriate solution method for a given problem.
   - Formulate and solve first-order ODEs analytically using separation of variables, integrating factors, and exact equation techniques.
   - Solve second-order and higher-order linear ODEs using methods including undetermined coefficients, variation of parameters, and series solutions.
@@ -65,14 +64,12 @@ page-layout: article
 9. Partial DEs and Series Solutions
 10. Applications in AI&ML: Neural ODEs and Gradient Flow
 
-
 ---
 
 ### Exams
 
-* **Midterm Exam** ([2026](exams/YZZ201_MidtermExam_2026.pdf))
-* **Final Exam**
-
+- **Midterm Exam** ([2026](exams/YZZ201_MidtermExam_2026.pdf))
+- **Final Exam**
 
 ---
 
@@ -80,29 +77,10 @@ page-layout: article
 
 *No active announcements at the moment.*
 
+:::
+
 ---
-
-### Anonymous Feedback Form
-
-<p style="font-size: 0.95em; color: #4A5D50;">
-You can submit your questions, suggestions, or feedback regarding <strong>YZZ201</strong> completely anonymously using the form below.
-</p>
-
-```{=html}
-<form action="https://formsubmit.co" method="POST" style="margin-top: 15px;">
-  <input type="hidden" name="_subject" value="YZZ201 - Anonymous Student Feedback">
-  <div style="margin-bottom: 12px;">
-    <input type="text" name="topic" placeholder="Topic / Week (Optional)" style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;">
-  </div>
-  <div style="margin-bottom: 15px;">
-    <textarea name="feedback" rows="4" placeholder="Write your anonymous feedback here *" required style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;"></textarea>
-  </div>
-  <button type="submit" class="btn btn-outline-dark" style="padding: 10px 25px;">Submit Anonymous Feedback</button>
-</form>
-```
 
 ::: {.text-center style="margin-top: 30px;"}
 [← Back to Courses](courses.qmd){.btn .btn-outline-dark}
-:::
-
 :::

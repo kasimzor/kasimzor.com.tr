@@ -4,6 +4,7 @@ page-layout: article
 ---
 
 ::: {.profile-card}
+::: {style="text-align: justify;"}
 ## PUBLICATIONS {.text-center}
 
 *Primary-supervised (PS) and co-supervised (CS) postgraduate students of K. Zor are indicated where applicable.*
@@ -131,5 +132,5 @@ page-layout: article
 [5] M. B. Latran, A. Teke, and K. Zor, "Akıllı Eviriciler ile Yenilenebilir Enerji Tabanlı Dağınık Üretim Sistemlerinin Akıllı Şebekelere Entegrasyonu," in *IV. Elektrik Tesisat Ulusal Kongre ve Sergisi*, Izmir, Türkiye, Oct. 21–24, 2015, pp. 246–255.
 
 [6] K. Zor, A. Teke, and M. Tümay, "Biyokütle ve Katı Atıkların Yakıt Olarak Kullanıldığı Gaz Motorlu Kojenerasyon Santralleri ile Yenilenebilir Enerji Üretimi," in *VIII. Yenilenebilir Enerji Kaynakları Sempozyumu (YEKSEM 2015)*, Adana, Türkiye, Oct. 15–16, 2015, pp. 91–95.
-
+:::
 :::

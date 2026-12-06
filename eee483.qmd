@@ -1,0 +1,100 @@
+---
+title: ""
+page-layout: article
+---
+
+::: {.profile-card}
+
+<div style="text-align: center;">
+  <img src="Logo_ATU.png" alt="AAT Science and Technology University" style="width: 150px; height: auto; margin-bottom: 10px;">
+  <p style="text-align: center; line-height: 1.7; margin-top: 10px; margin-bottom: 15px;">
+    <strong>FACULTY OF ENGINEERING</strong><br>
+    <strong>DEPARTMENT OF ELECTRICAL AND ELECTRONIC ENGINEERING</strong>
+  </p>
+  <h2>EEE483 - INTRODUCTION TO ENERGY ANALYTICS</h2>
+</div>
+
+:::
+
+---
+
+::: {style="text-align: justify;"}
+
+### Course Information
+
+- **Venue:** DK203, M1 Building
+- **Date&Time:** 13:00-15:30 on Fridays
+- **Objectives:** This course aims to teach theoretical and practical aspects of energy analytics by covering major electric power system applications of predictive analytics.
+- **Contents:** An Overview of Turkish Electric Power System and Electricity Market, Darting a Glance at Digitalisation of Energy and Internet of Energy Concepts, Introduction to Energy Analytics, Basics of Julia Programming Language, Data Structures, Control Structures, Functions, Preparation and Wrangling of Energy Data, Visualisation of Energy Data, Exploratory Data Analysis for Energy Analytics, Introduction to Electric Load Forecasting, Case Studies.
+
+---
+
+### Lecture Notes
+
+1. In Preparation
+2. An Overview of Turkish Electric Power System and Electricity Market
+3. Hands-on Exercise: Turkish Electricity Market EPİAŞ Transparency Platform
+4. Darting a Glance at Digitalisation of Energy and Internet of Energy Concepts
+5. Introduction to Energy Analytics: Energy Analytics and Electricity Markets: Foundations
+6. Introduction to Energy Analytics: Measuring Energy, Energy Conversion, Energy Carriers, Energy Use in Transportation, Buildings, and Industry
+7. Tutorial for Midterm Exam
+
+---
+
+### Laboratory
+
+- Venue: Computer Lab 2, M3 Building
+- Date&Time: 09:00-11:00 on Wednesdays
+- Platform: DataCamp Classrooms
+
+---
+
+### Exams
+
+- **Midterm Exam** ([2026](exams/EEE483_MidtermExam_2026.pdf))
+- **Final Exam**
+
+---
+
+### Announcements
+
+[**Click for the LinkedIn announcement.**](https://lnkd.in/p/dt8zN3Zp)
+
+There will be no paper-based final exam in the scope of this course. Each student will prepare a final presentation and he/she will present it on the 25th of December, 2026.
+
+**Presentation Guidelines:**
+
+- AI-assisted presentations must be prepared in LaTeX Beamer.
+- Each presentation must possess at most 15 slides and contain the following sections: Contents, Introduction, Material and Methods, Results and Discussion, Conclusions, Acknowledgements
+- Duration for each presentation should not exceed 10 min.
+
+**Award:** Committee will select the best presentation on the 25th of December, 2026. The selected best presentation will be converted to an IEEE Conference Proceeding under the supervision of the course lecturer and will be submitted to [IEEE 9th Global Power, Energy and Communication Conference (GPECOM2027)](https://gpecom.org) which will take place in Amsterdam, The Netherlands between June 23-25, 2027. The author of the best presentation's virtual participation costs (around 275 EUR) will be covered by the course lecturer.
+
+<div style="text-align: center; margin-top: 20px; margin-bottom: 12px;">
+  <strong>List of Final Presentations</strong><br>
+  <em>(Data Source: Power Plant Generation Data will be acquired by the EPİAŞ Transparency Platform)</em>
+</div>
+
+| # | Student | Power Plant | Forecasting Models / Methods |
+| :-: | :--- | :--- | :--- |
+| 1 | Emine YAĞIZ | Seyhan-1 HPP | MLR, ARIMAX, and LSTM Networks |
+| 2 | Halis M. SALTAN | ITC Adana LFGPP | Deep Transformer, SVM (RBF Kernel), and Random Forest |
+| 3 | R. Buse MENTEŞ | Sugözü TPP | GRU Networks, CNN, and Naive |
+| 4 | Talha D. MESUTGİL | Andoz WPP *(Probabilistic)* | Autoencoder, Prophet, and GEP |
+| 5 | M. Oğuzhan ÜSTÜN | Kızıldere-3 GPP | Quantile Regression, LightGBM, and Bi-LSTM |
+| 6 | Musa MALKOÇ | Acıbadem Bursa CCHP | Simple RNN, LM-BP ANN, and Genetic Algorithm |
+| 7 | Mert Can ÇİÇEK | Hunutlu TPP | GMDH Networks, kNN, and ANFIS |
+| 8 | E. Özgür UZUN | Atlas TPP | RBF ANN, CatBoost, and Fuzzy Logic |
+| 9 | Ali Osman EROĞLU | Kadıncık HPP | TFT, XGBoost, and SARIMAX |
+| 10 | Yüksel GÖZÜGÜZEL | Gökçedağ WPP *(Probabilistic)* | Quantile Regression, LSTM Networks, and CNN-GRU Networks |
+| 11 | Eymen A. ŞAHİN | Karapınar YEKA-1 Meke SPVPP | GBDT, Graph NN, and TCN |
+
+: {.striped .hover}
+
+:::
+
+---
+
+::: {.text-center style="margin-top: 30px;"}
+[← Back to Courses](courses.qmd){.btn .btn-outline-dark}
+:::

@@ -1,41 +1,32 @@
 {
-  "index.qmd": {
-    "index.html": "fee5fd19"
-  },
-  "about.qmd": {
-    "about.html": "1d72e189"
-  },
   "courses.qmd": {
-    "courses.html": "5037a189"
+    "courses.html": "b9e92938"
   },
   "contact.qmd": {
-    "contact.html": "d8c334bd"
+    "contact.html": "af7487fc"
+  },
+  "eee483.qmd": {
+    "eee483.html": "97c1d672"
   },
   "projects.qmd": {
-    "projects.html": "73395cdb"
+    "projects.html": "126cb05e"
   },
-  "publications.qmd": {
-    "publications.html": "9083918e"
-  },
-  "cv.qmd": {
-    "cv.html": "569d35b6"
+  "index.qmd": {
+    "index.html": "946e5543"
   },
   "yzz201.qmd": {
-    "yzz201.html": "5f5d111d"
+    "yzz201.html": "8818b8a8"
   },
-  "contact 2.qmd": {
-    "contact 2.html": "1a2fe6bb"
+  "publications.qmd": {
+    "publications.html": "b50e92e5"
   },
-  "projects 2.qmd": {
-    "projects 2.html": "a6333606"
+  "about.qmd": {
+    "about.html": "5f8a669d"
   },
-  "publications 2.qmd": {
-    "publications 2.html": "c7080f19"
+  "cv.qmd": {
+    "cv.html": "c13b193c"
   },
-  "yzz201 2.qmd": {
-    "yzz201 2.html": "7a275dbd"
-  },
-  "index 2.qmd": {
-    "index 2.html": "82857812"
+  "yzz205.qmd": {
+    "yzz205.html": "5633f3d8"
   }
 }

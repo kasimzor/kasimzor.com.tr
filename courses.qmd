@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Courses"
 page-layout: article
 ---
 
@@ -10,10 +10,10 @@ page-layout: article
 
 | Code | Course Name | Code | Course Name |
 | :--- | :--- | :--- | :--- |
-| **[YZZ201](yzz201.qmd)** | [Differential Equations](yzz201.qmd) | **YZZ210** | Artificial Intelligence Systems
-| **YZZ205** | Probability and Statistics |**YZZ208** | Signals and Systems |
+| **YZZ201** | [Differential Equations](yzz201.qmd) | **YZZ210** | Artificial Intelligence Systems |
+| **YZZ205** | [Probability and Statistics](yzz205.qmd) | **YZZ208** | Signals and Systems |
 | **YZZ211** | Introduction to Data Mining | **OMY104** | Temel Elektrik ve Elektronik |
-| **EEE483** | Introduction to Energy Analytics | **EEE356** | Data Analytics |
+| **EEE483** | [Introduction to Energy Analytics](eee483.qmd) | **EEE356** | Data Analytics |
 
 <br>
 
