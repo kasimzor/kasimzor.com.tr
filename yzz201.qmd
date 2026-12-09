@@ -60,9 +60,9 @@ page-layout: article
 5. [Second-Order Linear ODEs](lecturenotes/AI-C201_Chapter5_Second_Order_Linear_ODEs.pdf) ([Homework 4](homeworks/yzz201_hw4.pdf))
 6. [Higher-Order Linear ODEs](lecturenotes/AI-C201_Chapter6_Higher_Order_Linear_ODEs.pdf)
 7. [Laplace Transforms](lecturenotes/AI-C201_Chapter7_Laplace_Transforms.pdf)
-8. Systems of First-Order ODEs
-9. Partial DEs and Series Solutions
-10. Applications in AI&ML: Neural ODEs and Gradient Flow
+8. [Systems of First-Order ODEs](lecturenotes/AI-C201_Chapter8_Systems_of_First_Order_ODEs.pdf)
+9. [Partial DEs and Series Solutions](lecturenotes/AI-C201_Chapter9_Partial_Differential_Equations.pdf)
+10. [Applications in AI&ML: Neural ODEs and Gradient Flow](lecturenotes/AI-C201_Chapter10_Neural_ODEs_and_Gradient_Flow.pdf)
 
 ---
 

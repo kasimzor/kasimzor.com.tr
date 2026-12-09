@@ -1,0 +1,49 @@
+---
+title: ""
+page-layout: article
+---
+
+::: {.profile-card}
+
+<div style="text-align: center;">
+  <img src="Logo_ATU.png" alt="AAT Science and Technology University" style="width: 150px; height: auto; margin-bottom: 10px;">
+  <p style="text-align: center; line-height: 1.7; margin-top: 10px; margin-bottom: 15px;">
+    <strong>GRADUATE SCHOOL</strong><br>
+    <strong>DEPARTMENT OF ELECTRICAL AND ELECTRONIC ENGINEERING</strong>
+  </p>
+  <h2>EEE-U8000 - SPECIAL AREA COURSE</h2>
+</div>
+
+:::
+
+---
+
+::: {style="text-align: justify;"}
+
+Master's graduates can send their applications to [kzor[at]cu.edu.tr](mailto:kzor\@cu.edu.tr) before 1 January 2027 in order to be a PhD candidate under the supervision of Assoc. Prof. Kasım Zor by attaching the followings:<br>
+1. A certificate of discharge (for male applicants only),<br>
+2. A curriculum vitae (up-to-date),<br>
+3. An academic transcript,<br>
+4. A motivation letter in accordance with the following instructions:<br>
+    - Language: English,<br>
+    - Page limit: 2 pages (at most),<br>
+    - Font type: Times New Roman or Helvetica,<br>
+    - Font size: 12 pt,<br>
+    - Paragraph alignment: Justified,<br>
+    - Line spacing: 1.5,<br>
+    - File output format: PDF,<br>
+    - ALES result (or equivalent),<br>
+    - YDS result (or equivalent).<br>
+    
+---
+
+## **Active PhD Candidates under the Supervision or Co-Supervision of Dr Zor**<br>
+1. Ö*** C** T****<br>
+2. G****** G**** T****<br>
+3. B***** A**** A*****<br>
+
+---
+
+::: {.text-center style="margin-top: 30px;"}
+[← Back to Courses](courses.qmd){.btn .btn-outline-dark}
+:::

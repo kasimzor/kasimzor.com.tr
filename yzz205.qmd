@@ -49,15 +49,15 @@ page-layout: article
 
 ### Lecture Notes
 
-1. Introduction to Probability and Statistics for Machine Learning
-2. Random Experiments and Probabilities ([Homework 1](homeworks/yzz205_hw1.pdf), [Homework 2](homeworks/yzz205_hw2.pdf))
-3. Probability Distributions ([Homework 3](homeworks/yzz205_hw3.pdf), [Homework 4](homeworks/yzz205_hw4.pdf))
-4. Sampling and Estimation ([Homework 5](homeworks/yzz205_hw5.pdf))
-5. Hypothesis Testing
-6. Multivariate Models
-7. Regression
-8. Classification
-9. Clustering
+1. [Introduction to Probability and Statistics for Machine Learning](lecturenotes/YZZ205_Chapter1_Introduction to Probability and Statistics for Machine Learning.pdf)
+2. [Random Experiments and Probabilities](lecturenotes/YZZ205_Chapter2_Random Experiments and Probabilities.pdf) ([Homework 1](homeworks/yzz205_hw1.pdf), [Homework 2](homeworks/yzz205_hw2.pdf))
+3. [Probability Distributions](lecturenotes/YZZ205_Chapter3_Probability Distributions.pdf) ([Homework 3](homeworks/yzz205_hw3.pdf), [Homework 4](homeworks/yzz205_hw4.pdf))
+4. [Sampling and Estimation](lecturenotes/YZZ205_Chapter4_Sampling and Estimation.pdf) ([Homework 5](homeworks/yzz205_hw5.pdf))
+5. [Hypothesis Testing](lecturenotes/YZZ205_Chapter5_Hypothesis Testing.pdf)
+6. [Multivariate Models](lecturenotes/YZZ205_Chapter6_Multivariate Models.pdf)
+7. [Regression](lecturenotes/YZZ205_Chapter7_Regression.pdf)
+8. [Classification](lecturenotes/YZZ205_Chapter8_Classification.pdf)
+9. [Clustering](lecturenotes/YZZ205_Chapter9_Clustering.pdf)
 
 ---
 

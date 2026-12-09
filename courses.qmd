@@ -12,7 +12,7 @@ page-layout: article
 | :--- | :--- | :--- | :--- |
 | **YZZ201** | [Differential Equations](yzz201.qmd) | **YZZ210** | Artificial Intelligence Systems |
 | **YZZ205** | [Probability and Statistics](yzz205.qmd) | **YZZ208** | Signals and Systems |
-| **YZZ211** | Introduction to Data Mining | **OMY104** | Temel Elektrik ve Elektronik |
+| **YZZ211** | [Introduction to Data Mining](yzz211.qmd) | **OMY104** | Temel Elektrik ve Elektronik |
 | **EEE483** | [Introduction to Energy Analytics](eee483.qmd) | **EEE356** | Data Analytics |
 
 <br>
@@ -21,7 +21,7 @@ page-layout: article
 
 | Code | Course Name | Code | Course Name |
 | :--- | :--- | :--- | :--- |
-| **AIC701** | Special Area Course | **AIE507** | Applied Machine Learning |
+| **AIC701** | [Special Area Course](AIC701.qmd) | **AIE507** | Applied Machine Learning |
 | **AIE505** | Applied Deep Learning | **AIE504** | Applied Data Mining |
 | **AIE511** | Big Data Analytics | **AIE517** | Time Series Analysis and Forecasting |
 
@@ -31,6 +31,6 @@ page-layout: article
 
 | Code | Course Name |
 | :--- | :--- |
-| **EEE-U8000** | Special Area Course |
+| **EEE-U8000** | [Special Area Course](eee-u8000.qmd) |
 
 :::
