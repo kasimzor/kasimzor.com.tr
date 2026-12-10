@@ -31,13 +31,13 @@ page-layout: article
 
 ### Lecture Notes
 
-1. In Preparation
-2. An Overview of Turkish Electric Power System and Electricity Market
-3. Hands-on Exercise: Turkish Electricity Market EPİAŞ Transparency Platform
-4. Darting a Glance at Digitalisation of Energy and Internet of Energy Concepts
-5. Introduction to Energy Analytics: Energy Analytics and Electricity Markets: Foundations
-6. Introduction to Energy Analytics: Measuring Energy, Energy Conversion, Energy Carriers, Energy Use in Transportation, Buildings, and Industry
-7. Tutorial for Midterm Exam
+1. [Course Introduction and Scope](lecturenotes/EEE483_W1.pdf)
+2. [An Overview of Turkish Electric Power System and Electricity Market](https://aplusenerji.com.tr/wp-content/uploads/2026/09/APLUS-EnergyConsulting_EnergySectorReport_2026.pdf)
+3. Hands-on Exercise: [Turkish Electricity Market EPİAŞ Transparency Platform](https://seffaflik.epias.com.tr)
+4. Darting a Glance at [Digitalisation of Energy](https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:52026DC0501) and [Internet of Energy](https://doi.org/10.1016/j.rser.2020.109840) Concepts
+5. [Introduction to Energy Analytics](lecturenotes/EEE483 - Energy Data Analytics.pdf) and [Foundations of Electricity Markets](https://pierrepinson.com/teaching/module-01.html)
+6. [Measuring Energy, Energy Conversion, Energy Carriers, Energy Use in Transportation, Buildings, and Industry](lecturenotes/EEE483-Measuring Energy.pdf)
+7. [Tutorial for Midterm Exam](lecturenotes/EEE483_W7_slides.html)
 
 ---
 
