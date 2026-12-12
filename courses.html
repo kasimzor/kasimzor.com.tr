@@ -6,8 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Courses taught by Assoc. Prof.&nbsp;Kasım Zor at Çukurova University and Adana Alparslan Türkeş Science and Technology University, with lecture notes, homework and teaching history.">
 
-<title>courses – Assoc. Prof. Kasım ZOR</title>
+<title>Courses – Assoc. Prof. Kasım ZOR</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -77,6 +79,18 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Courses">
+<meta property="og:description" content="Courses taught by Assoc. Prof.&nbsp;Kasım Zor at Çukurova University and Adana Alparslan Türkeş Science and Technology University, with lecture notes, homework and teaching history.">
+<meta property="og:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta property="og:site_name" content="Assoc. Prof.&nbsp;Kasım ZOR">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Courses">
+<meta name="twitter:description" content="Courses taught by Assoc. Prof.&nbsp;Kasım Zor at Çukurova University and Adana Alparslan Türkeş Science and Technology University, with lecture notes, homework and teaching history.">
+<meta name="twitter:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -105,6 +119,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -128,23 +146,23 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://scholar.google.com.tr/citations?user=Nj0KwMMAAAAJ"> 
-<span class="menu-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i></span></a>
+<span class="menu-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i><span class="visually-hidden">Google Scholar</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://www.scopus.com/authid/detail.uri?authorId=56818910100"> 
-<span class="menu-text"><i class="ai  ai-scopus" aria-label="scopus"></i></span></a>
+<span class="menu-text"><i class="ai  ai-scopus" aria-label="scopus"></i><span class="visually-hidden">Scopus</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://orcid.org/0000-0001-6443-114X"> 
-<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i></span></a>
+<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i><span class="visually-hidden">ORCID</span></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://publons.com/researcher/F-4743-2018"> 
-<span class="menu-text"><i class="ai  ai-clarivate" aria-label="clarivate"></i></span></a>
+    <a class="nav-link" href="https://www.webofscience.com/wos/author/rid/F-4743-2018"> 
+<span class="menu-text"><i class="ai  ai-clarivate" aria-label="clarivate"></i><span class="visually-hidden">Web of Science</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://www.researchgate.net/profile/Kasim_Zor"> 
-<span class="menu-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i></span></a>
+<span class="menu-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i><span class="visually-hidden">ResearchGate</span></span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://www.linkedin.com/in/kasimzor/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
@@ -203,12 +221,72 @@ ul.task-list li input[type="checkbox"] {
 .courses-wrapper td:first-child {
   width: 30%;
 }
+.teaching-history {
+  max-width: 820px;
+  margin: 2.5rem auto 0 auto;
+  text-align: left;
+}
+.teaching-history summary {
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1b4d3e;
+  padding: 0.75rem 1rem;
+  background-color: #f2f7f4;
+  border-radius: 8px;
+  list-style-position: inside;
+}
+.teaching-history details[open] summary {
+  margin-bottom: 1rem;
+}
+.teaching-history h4 {
+  color: #225B34;
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.6rem 0;
+}
+.teaching-history h5 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4a5d50;
+  margin: 1rem 0 0.4rem 0;
+}
+.teaching-history table {
+  width: 100%;
+  font-size: 0.92rem;
+  margin-bottom: 0.75rem;
+}
+.teaching-history th,
+.teaching-history td {
+  text-align: left !important;
+  padding: 0.4rem 0.6rem !important;
+}
+.teaching-history th:nth-child(3),
+.teaching-history td:nth-child(3) {
+  border-left: none !important;
+}
+.teaching-history col {
+  width: auto !important;
+}
+.teaching-history td:first-child {
+  white-space: nowrap;
+  width: 7.5rem;
+}
+.teaching-history td:nth-child(3) {
+  white-space: nowrap;
+}
+@media (max-width: 576px) {
+  .teaching-history table { font-size: 0.82rem; }
+  .teaching-history td:first-child { width: auto; }
+  .teaching-history td:nth-child(3) { white-space: normal; }
+}
 </style>
 <div class="profile-card">
 <section id="courses" class="level2 courses-wrapper">
 <h2 data-anchor-id="courses">COURSES</h2>
 <div class="dept-notes">
-<p><strong>Course Prefixes:</strong><br> <strong>YZZ:</strong> Department of Artificial Intelligence and Machine Learning<br> <strong>EEE:</strong> Department of Electrical and Electronic Engineering<br> <strong>OMY:</strong> Department of Automotive Engineering</p>
+<p><strong>Course Prefixes:</strong><br> <strong>YZZ:</strong> Department of Artificial Intelligence and Machine Learning<br> <strong>EEE:</strong> Department of Electrical and Electronic Engineering<br> <strong>OMY:</strong> Department of Automotive Engineering<br> <strong>ESE:</strong> Department of Energy Systems Engineering</p>
 </div>
 <section id="undergraduate-courses" class="level3">
 <h3 data-anchor-id="undergraduate-courses">Undergraduate Courses</h3>
@@ -304,8 +382,285 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<p><em>Prospective MSc and PhD students: see the <a href="./students.html#apply">Students</a> page.</em></p>
 </section>
 </section>
+<div class="teaching-history">
+<details>
+<summary>
+Teaching History, 2020–2026 (38 courses)
+</summary>
+<section id="çukurova-university" class="level4">
+<h4 data-anchor-id="çukurova-university">Çukurova University</h4>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Course</th>
+<th style="text-align: left;">Terms Taught</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>YZZ201</strong></td>
+<td style="text-align: left;">Differential Equations</td>
+<td style="text-align: left;">Autumn 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>YZZ205</strong></td>
+<td style="text-align: left;">Probability and Statistics</td>
+<td style="text-align: left;">Autumn 2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>YZZ211</strong></td>
+<td style="text-align: left;">Introduction to Data Mining</td>
+<td style="text-align: left;">Autumn 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE113</strong></td>
+<td style="text-align: left;">Introduction to Electrical Engineering</td>
+<td style="text-align: left;">Autumn 2023, Autumn 2024, Autumn 2025</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE203</strong></td>
+<td style="text-align: left;">Complex Calculus</td>
+<td style="text-align: left;">Autumn 2025</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>OMY104</strong></td>
+<td style="text-align: left;">Temel Elektrik ve Elektronik</td>
+<td style="text-align: left;">Spring 2026</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="adana-alparslan-türkeş-science-and-technology-university" class="level4">
+<h4 data-anchor-id="adana-alparslan-türkeş-science-and-technology-university">Adana Alparslan Türkeş Science and Technology University</h4>
+<section id="undergraduate" class="level5">
+<h5 data-anchor-id="undergraduate">Undergraduate</h5>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Course</th>
+<th style="text-align: left;">Terms Taught</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE105</strong></td>
+<td style="text-align: left;">Introduction to Computer Programming I</td>
+<td style="text-align: left;">Autumn 2020</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE110</strong></td>
+<td style="text-align: left;">Computer Programming</td>
+<td style="text-align: left;">Spring 2020 – Spring 2026 (7 terms)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE208</strong></td>
+<td style="text-align: left;">Circuit Theory II</td>
+<td style="text-align: left;">Spring 2023</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE222</strong></td>
+<td style="text-align: left;">Electrical Circuits Lab II</td>
+<td style="text-align: left;">Spring 2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE225</strong></td>
+<td style="text-align: left;">Engineering Mathematics I</td>
+<td style="text-align: left;">Autumn 2021, Autumn 2022</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE356</strong></td>
+<td style="text-align: left;">Data Analytics</td>
+<td style="text-align: left;">Spring 2021 – Spring 2026 (5 terms)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE407</strong></td>
+<td style="text-align: left;">Renewable Energy</td>
+<td style="text-align: left;">Spring 2020 – Autumn 2025 (7 terms)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE423</strong></td>
+<td style="text-align: left;">Embedded Systems</td>
+<td style="text-align: left;">Autumn 2023, Spring 2024</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE435</strong></td>
+<td style="text-align: left;">Machine Learning</td>
+<td style="text-align: left;">Spring 2025</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE453</strong></td>
+<td style="text-align: left;">Electrical Transmission and Distribution</td>
+<td style="text-align: left;">Spring 2020, Spring 2022</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE480</strong></td>
+<td style="text-align: left;">Graduation Project</td>
+<td style="text-align: left;">Spring 2020, Spring 2022</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE481</strong></td>
+<td style="text-align: left;">Graduation Project I</td>
+<td style="text-align: left;">Autumn 2021, Autumn 2023, Spring 2024</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE482</strong></td>
+<td style="text-align: left;">Graduation Project II</td>
+<td style="text-align: left;">Spring 2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE483</strong></td>
+<td style="text-align: left;">Introduction to Energy Analytics</td>
+<td style="text-align: left;">Spring 2022, Spring 2024, Autumn 2026</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE497</strong></td>
+<td style="text-align: left;">Graduation Project I</td>
+<td style="text-align: left;">Autumn 2024, Autumn 2025, Spring 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE498</strong></td>
+<td style="text-align: left;">Graduation Project II</td>
+<td style="text-align: left;">Spring 2025</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>ESE208</strong></td>
+<td style="text-align: left;">Circuit Theory II</td>
+<td style="text-align: left;">Spring 2023</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ESE222</strong></td>
+<td style="text-align: left;">Electrical Circuits Lab II</td>
+<td style="text-align: left;">Spring 2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>ESE305</strong></td>
+<td style="text-align: left;">Energy Transmission and Distribution</td>
+<td style="text-align: left;">Autumn 2022</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>ESE313</strong></td>
+<td style="text-align: left;">Energy Efficiency</td>
+<td style="text-align: left;">Autumn 2022</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="masters" class="level5">
+<h5 data-anchor-id="masters">Master’s</h5>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Course</th>
+<th style="text-align: left;">Terms Taught</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE7019</strong></td>
+<td style="text-align: left;">Pattern Recognition</td>
+<td style="text-align: left;">Spring 2026</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE7195</strong></td>
+<td style="text-align: left;">Python for Data Science</td>
+<td style="text-align: left;">Autumn 2021 – Autumn 2025 (6 terms)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE7196</strong></td>
+<td style="text-align: left;">Sustainable Energy</td>
+<td style="text-align: left;">Autumn 2021 – Spring 2024 (4 terms)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE7199</strong></td>
+<td style="text-align: left;">Energy Analytics</td>
+<td style="text-align: left;">Autumn 2022 – Autumn 2025 (4 terms)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE7200</strong></td>
+<td style="text-align: left;">CCHP Systems</td>
+<td style="text-align: left;">Spring 2023 – Spring 2026 (4 terms)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE-U7000</strong></td>
+<td style="text-align: left;">Special Area Course</td>
+<td style="text-align: left;">Autumn 2021 – Spring 2026 (10 terms)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="doctoral" class="level5">
+<h5 data-anchor-id="doctoral">Doctoral</h5>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Course</th>
+<th style="text-align: left;">Terms Taught</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE8025</strong></td>
+<td style="text-align: left;">Statistical Machine Learning</td>
+<td style="text-align: left;">Spring 2025, Autumn 2025</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE8182</strong></td>
+<td style="text-align: left;">Electric Load Forecasting</td>
+<td style="text-align: left;">Spring 2023</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE8183</strong></td>
+<td style="text-align: left;">Energy Informatics</td>
+<td style="text-align: left;">Autumn 2022, Spring 2023, Spring 2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE8188</strong></td>
+<td style="text-align: left;">Renewables in Electricity Markets</td>
+<td style="text-align: left;">Autumn 2024</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>EEE8189</strong></td>
+<td style="text-align: left;">Digitalisation of Energy Systems</td>
+<td style="text-align: left;">Autumn 2023, Autumn 2024</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>EEE-U8000</strong></td>
+<td style="text-align: left;">Special Area Course</td>
+<td style="text-align: left;">Autumn 2024 – Autumn 2026 (5 terms)</td>
+</tr>
+</tbody>
+</table>
+</section></section></details>
+
+
+</div>
 </div>
 
 

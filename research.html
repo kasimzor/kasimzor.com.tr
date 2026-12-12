@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="description" content="Research themes of Assoc. Prof.&nbsp;Kasım Zor: electricity demand forecasting, renewable generation forecasting, distribution grid analytics, energy markets and interpretable machine learning.">
+
+<title>Research – Assoc. Prof. Kasım ZOR</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./images/favicon.png" rel="icon" type="image/png">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-7fd4706bd31fce16c6f0ec82a16724b6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/all.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/fontawesome6-6.7.2/latex-fontsize.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/all.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/academicons-1.9.4/size.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Research">
+<meta property="og:description" content="Research themes of Assoc. Prof.&nbsp;Kasım Zor: electricity demand forecasting, renewable generation forecasting, distribution grid analytics, energy markets and interpretable machine learning.">
+<meta property="og:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta property="og:site_name" content="Assoc. Prof.&nbsp;Kasım ZOR">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Research">
+<meta name="twitter:description" content="Research themes of Assoc. Prof.&nbsp;Kasım Zor: electricity demand forecasting, renewable generation forecasting, distribution grid analytics, energy markets and interpretable machine learning.">
+<meta name="twitter:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Assoc. Prof.&nbsp;Kasım ZOR</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html"> 
+<span class="menu-text">Home</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./about.html"> 
+<span class="menu-text">About</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="./research.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./cv.html"> 
+<span class="menu-text">CV</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./courses.html"> 
+<span class="menu-text">Courses</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./projects.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./contact.html"> 
+<span class="menu-text">Contact</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="https://scholar.google.com.tr/citations?user=Nj0KwMMAAAAJ"> 
+<span class="menu-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i><span class="visually-hidden">Google Scholar</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.scopus.com/authid/detail.uri?authorId=56818910100"> 
+<span class="menu-text"><i class="ai  ai-scopus" aria-label="scopus"></i><span class="visually-hidden">Scopus</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://orcid.org/0000-0001-6443-114X"> 
+<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i><span class="visually-hidden">ORCID</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.webofscience.com/wos/author/rid/F-4743-2018"> 
+<span class="menu-text"><i class="ai  ai-clarivate" aria-label="clarivate"></i><span class="visually-hidden">Web of Science</span></span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="https://www.researchgate.net/profile/Kasim_Zor"> 
+<span class="menu-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i><span class="visually-hidden">ResearchGate</span></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.linkedin.com/in/kasimzor/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<style>
+.research-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.research-intro {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  text-align: justify;
+  margin: 1.25rem 0 1.75rem 0;
+}
+
+/* Tema özet kartları */
+.theme-grid > p {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 0 0 2.25rem 0;
+}
+.theme-grid a {
+  display: block;
+  text-decoration: none;
+  background-color: #f2f7f4;
+  border-radius: 8px;
+  padding: 0.9rem 0.75rem;
+  text-align: center;
+  color: #1f2d3d;
+  font-weight: 600;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  transition: background-color 0.2s ease;
+}
+.theme-grid a:hover {
+  background-color: #e3eee7;
+}
+.theme-grid .theme-icon {
+  display: block;
+  font-size: 1.5rem;
+  color: #225B34;
+  margin-bottom: 0.4rem;
+}
+
+/* Tema bölümleri */
+.theme-section {
+  background-color: #f8faf9;
+  border-left: 4px solid #1b4d3e;
+  border-radius: 0 8px 8px 0;
+  padding: 1.1rem 1.35rem 0.6rem 1.35rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+  scroll-margin-top: 90px;
+}
+.theme-section h3 {
+  color: #1b4d3e;
+  font-size: 1.3rem;
+  margin-top: 0.2rem;
+  margin-bottom: 0.75rem;
+}
+.theme-section h3 .bi, .theme-section h3 i {
+  margin-right: 0.35rem;
+}
+.theme-section {
+  text-align: left;
+}
+.theme-section p,
+.theme-section li {
+  text-align: justify;
+  line-height: 1.7;
+}
+/* Kısa başlık + rozet satırları gerilmesin */
+.theme-section .badge-row p,
+.theme-section .thesis-list li {
+  text-align: left;
+}
+.theme-section h5 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4a5d50;
+  margin: 1rem 0 0.4rem 0;
+}
+.theme-section ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0.6rem;
+}
+.theme-section li {
+  margin-bottom: 0.35rem;
+  font-size: 0.95rem;
+}
+
+/* Proje ve durum etiketleri */
+.meta-badge {
+  display: inline-block;
+  background-color: #e6efe9;
+  color: #1b4d3e;
+  padding: 0.15rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin: 0 0.3rem 0.35rem 0;
+  text-decoration: none;
+}
+a.meta-badge:hover {
+  background-color: #d5e6db;
+  color: #143820;
+}
+.meta-badge.status {
+  background-color: #eef2f5;
+  color: #334155;
+}
+.meta-badge.award {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+@media (max-width: 768px) {
+  .theme-grid > p {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 576px) {
+  .research-intro,
+  .theme-section p,
+  .theme-section li {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  .theme-section {
+    padding: 1rem 1rem 0.5rem 1rem;
+  }
+  /* Yayın başlıkları büyük harfli kelimelerden oluştuğu için heceleme işe yaramıyor;
+     dar ekranda iki yana yaslayınca çok büyük boşluklar açılıyor */
+  .theme-section li {
+    text-align: left;
+  }
+}
+</style>
+<div class="profile-card">
+<section id="research" class="level2 text-center research-wrapper">
+<h2 class="text-center" data-anchor-id="research">RESEARCH</h2>
+<div class="research-intro">
+<p>Dr Zor’s research lies at the intersection of forecasting and analytics, artificial intelligence and machine learning, and electrical energy and power systems. The common thread is turning measured energy data into reliable and interpretable forecasts that support the planning and operation of modern power systems, from individual buildings and prosumers to power plants and distribution networks.</p>
+</div>
+<div class="theme-grid">
+<p><a href="#demand"><span class="theme-icon"><i class="fa-solid fa-chart-line" aria-label="chart-line"></i></span>Electricity Demand Forecasting</a> <a href="#renewables"><span class="theme-icon"><i class="fa-solid fa-solar-panel" aria-label="solar-panel"></i></span>Renewable Generation Forecasting</a> <a href="#grid"><span class="theme-icon"><i class="fa-solid fa-plug-circle-bolt" aria-label="plug-circle-bolt"></i></span>Distribution Grid Analytics</a> <a href="#markets"><span class="theme-icon"><i class="fa-solid fa-money-bill-trend-up" aria-label="money-bill-trend-up"></i></span>Energy Markets and Emissions</a> <a href="#methods"><span class="theme-icon"><i class="fa-solid fa-dna" aria-label="dna"></i></span>Interpretable and Evolutionary Machine Learning</a> <a href="#chp"><span class="theme-icon"><i class="fa-solid fa-industry" aria-label="industry"></i></span>Cogeneration and Energy Efficiency</a></p>
+</div>
+<div id="demand" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063686172742d6c696e65203e7d7d-electricity-demand-forecasting" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c2066612063686172742d6c696e65203e7d7d-electricity-demand-forecasting"><i class="fa-solid fa-chart-line" aria-label="chart-line"></i> Electricity Demand Forecasting</h3>
+<p>Forecasting electricity consumption across horizons and scales: very short-term forecasts for households, buildings and prosumers, medium-term forecasts for hospitals, and national demand under unusual conditions such as the COVID-19 pandemic. Recent work extends these methods to electric vehicle charging demand. This line of research began with Dr Zor’s PhD thesis on real-time short-term forecasting of electrical energy consumption using artificial intelligence-based techniques.</p>
+<section id="key-publications" class="level5">
+<h5 data-anchor-id="key-publications">Key publications</h5>
+<ul>
+<li>Short-Term Building Electrical Energy Consumption Forecasting by Employing Gene Expression Programming and GMDH Networks. <em>Energies</em>, 2020. <a href="https://doi.org/10.3390/en13051102">doi</a></li>
+<li>Electricity Demand Forecasting Using Deep Polynomial Neural Networks and Gene Expression Programming during COVID-19 Pandemic. <em>Applied Sciences</em>, 2025. <a href="https://doi.org/10.3390/app15052843">doi</a></li>
+<li>A Comprehensive Benchmark of Machine Learning-Based Algorithms for Medium-Term Electric Vehicle Charging Demand Prediction. <em>Journal of Supercomputing</em>, 2025. <a href="https://doi.org/10.1007/s11227-025-06975-8">doi</a></li>
+<li>Prosumer Electricity Demand Forecasting Using Artificial Intelligence-Based Algorithms Incorporating Meteorological Data. <em>Engineering Applications of AI for Demand Forecasting</em>, CRC Press, 2026. <a href="https://doi.org/10.1201/9781003541875-11">doi</a></li>
+</ul>
+</section>
+<section id="related-projects" class="level5">
+<h5 data-anchor-id="related-projects">Related projects</h5>
+<div class="badge-row">
+<p><a href="./projects.html" class="meta-badge">Prosumer load forecasting (PI, 2024–2025)</a> <a href="./projects.html" class="meta-badge">Electric demand prediction with ANN (2017–2019)</a> <a href="./projects.html" class="meta-badge">Household consumption forecasting (2017–2018)</a></p>
+</div>
+</section>
+</section>
+</div>
+<div id="renewables" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c61722d70616e656c203e7d7d-renewable-generation-forecasting" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120736f6c61722d70616e656c203e7d7d-renewable-generation-forecasting"><i class="fa-solid fa-solar-panel" aria-label="solar-panel"></i> Renewable Generation Forecasting</h3>
+<p>Forecasting the output of renewable power plants to support their integration into the grid: hydroelectric generation with tree-based machine learning, geothermal generation with recurrent neural networks, and solar irradiation and photovoltaic power. Earlier work addressed maximum power point tracking and micro-inverter design for photovoltaic systems, and open-source energy system modelling through the PyPSA-Earth initiative.</p>
+<section id="key-publications-1" class="level5">
+<h5 data-anchor-id="key-publications-1">Key publications</h5>
+<ul>
+<li>An Innovative Approach for Forecasting the Hydroelectricity Generation by Benchmarking Tree-Based Machine Learning Models. <em>Applied Sciences</em>, 2025. <a href="https://doi.org/10.3390/app151910514">doi</a></li>
+<li>Forecasting Electricity Generation of a Geothermal Power Plant Using LSTM and GRU Networks. <em>GPECOM2025</em>, 2025. <a href="https://doi.org/10.1109/GPECOM65896.2025.11061839">doi</a></li>
+<li>A Novel Gene Expression Programming-Based MPPT Technique for PV Micro-Inverter Applications under Fast-Changing Atmospheric Conditions. <em>Solar Energy</em>, 2022. <a href="https://doi.org/10.1016/j.solener.2022.05.012">doi</a></li>
+</ul>
+</section>
+<section id="theses" class="level5">
+<h5 data-anchor-id="theses">Theses</h5>
+<div class="thesis-list">
+<ul>
+<li>Basin-Based Hierarchical Hydroelectric Power Forecasting. <span class="meta-badge">PhD</span> <span class="meta-badge status">In progress</span></li>
+<li>Hydroelectric Power Forecasting via Tree-Based Machine Learning Algorithms. <span class="meta-badge">MSc</span> <span class="meta-badge status">2024</span></li>
+<li>Forecasting Photovoltaic Power Generation Using Machine Learning-Based Methods. <span class="meta-badge">MSc, co-supervised</span> <span class="meta-badge status">In progress</span></li>
+<li>Deep Learning-Based Daily Solar Irradiation Prediction for Adana Region. <span class="meta-badge">MSc, co-supervised</span> <span class="meta-badge status">2023</span></li>
+</ul>
+</div>
+</section>
+<section id="related-projects-1" class="level5">
+<h5 data-anchor-id="related-projects-1">Related projects</h5>
+<div class="badge-row">
+<p><a href="./projects.html" class="meta-badge">PyPSA meets Africa and PyPSA-Earth (2021–2022)</a></p>
+</div>
+</section>
+</section>
+</div>
+<div id="grid" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120706c75672d636972636c652d626f6c74203e7d7d-distribution-grid-analytics" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120706c75672d636972636c652d626f6c74203e7d7d-distribution-grid-analytics"><i class="fa-solid fa-plug-circle-bolt" aria-label="plug-circle-bolt"></i> Distribution Grid Analytics</h3>
+<p>Data-driven tools for distribution system operators: short-term reactive power forecasting, detection of electricity theft and other non-technical losses, explainable forecasting of distribution transformer load ratios, and estimation of prosumer net metering.</p>
+<section id="key-publications-2" class="level5">
+<h5 data-anchor-id="key-publications-2">Key publications</h5>
+<ul>
+<li>Machine Learning-Based Electricity Theft Detection in Smart Grids: A Systematic Taxonomy, Comparative Synthesis, and Future Research Roadmap. <em>Energies</em>, 2026. <a href="https://doi.org/10.3390/en19235974">doi</a></li>
+<li>Machine Learning Estimation of Prosumer Net Metering Using Optimal Polynomial Basis Functions for Dimensionality Reduction. <em>Scientific Reports</em>, 2026. <a href="https://doi.org/10.1038/s41598-026-71068-2">doi</a></li>
+<li>Explainable Machine Learning for Distribution Transformer Load Ratio Forecasting. <em>GPECOM2026</em>, 2026. <a href="https://doi.org/10.1109/GPECOM70462.2026.11578502">doi</a> <span class="meta-badge award">Best Student Paper Award</span></li>
+<li>Advanced Machine Learning Algorithms for Reactive Power Forecasting in Electric Distribution Systems. <em>e-Prime – Advances in Electrical Engineering, Electronics and Energy</em>, 2025. <a href="https://doi.org/10.1016/j.prime.2025.101019">doi</a></li>
+</ul>
+</section>
+<section id="theses-1" class="level5">
+<h5 data-anchor-id="theses-1">Theses</h5>
+<div class="thesis-list">
+<ul>
+<li>Short-Term Reactive Power Forecasting Using Artificial Intelligence-Based Techniques. <span class="meta-badge">PhD</span> <span class="meta-badge status">In progress</span></li>
+<li>Electricity Theft Detection in Distribution Systems Using Machine Learning-Based Algorithms. <span class="meta-badge">PhD, co-supervised</span> <span class="meta-badge status">In progress</span></li>
+<li>Explainable Artificial Intelligence-Based Distribution Transformer Load Ratio Forecasting. <span class="meta-badge">MSc, co-supervised</span> <span class="meta-badge status">In progress</span></li>
+</ul>
+</div>
+</section>
+<section id="related-projects-2" class="level5">
+<h5 data-anchor-id="related-projects-2">Related projects</h5>
+<div class="badge-row">
+<p><a href="./projects.html" class="meta-badge">Non-technical loss detection (PI, 2021–2024)</a> <a href="./projects.html" class="meta-badge">Reactive power forecasting (PI, 2019–2021)</a></p>
+</div>
+</section>
+</section>
+</div>
+<div id="markets" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6f6e65792d62696c6c2d7472656e642d7570203e7d7d-energy-markets-and-emissions" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c206661206d6f6e65792d62696c6c2d7472656e642d7570203e7d7d-energy-markets-and-emissions"><i class="fa-solid fa-money-bill-trend-up" aria-label="money-bill-trend-up"></i> Energy Markets and Emissions</h3>
+<p>Applying the same forecasting toolkit beyond the grid: day-ahead electricity prices, commodity prices such as nickel, and national carbon dioxide emissions.</p>
+<section id="key-publications-3" class="level5">
+<h5 data-anchor-id="key-publications-3">Key publications</h5>
+<ul>
+<li>A Novel Gene Expression Programming Algorithm for Forecasting Carbon Dioxide Emissions in G7 Countries. <em>Applied Sciences</em>, 2026. <a href="https://doi.org/10.3390/app16104676">doi</a></li>
+<li>Medium- to Long-Term Nickel Price Forecasting Using LSTM and GRU Networks. <em>Resources Policy</em>, 2022. <a href="https://doi.org/10.1016/j.resourpol.2022.102906">doi</a></li>
+<li>Day-Ahead Electricity Price Forecasting Using Artificial Intelligence-Based Algorithms. <em>3ICT2023</em>, 2023. <a href="https://doi.org/10.1109/3ICT60104.2023.10391547">doi</a></li>
+</ul>
+</section>
+</section>
+</div>
+<div id="methods" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646e61203e7d7d-interpretable-and-evolutionary-machine-learning" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120646e61203e7d7d-interpretable-and-evolutionary-machine-learning"><i class="fa-solid fa-dna" aria-label="dna"></i> Interpretable and Evolutionary Machine Learning</h3>
+<p>A methodological thread runs through these applications. Symbolic and evolutionary models such as gene expression programming (GEP) and group method of data handling (GMDH) networks produce explicit forecasting equations that can be inspected, and explainable machine learning techniques are used to interpret black-box models. Related work examines practical forecasting questions such as handling missing data and choosing error metrics.</p>
+<section id="gep-and-gmdh-in-dr-zors-work" class="level5">
+<h5 data-anchor-id="gep-and-gmdh-in-dr-zors-work">GEP and GMDH in Dr Zor’s work</h5>
+<div class="badge-row">
+<p><a href="https://doi.org/10.3390/en13051102" class="meta-badge">Energies 2020</a> <a href="./publications.html" class="meta-badge">Book chapter 2021</a> <a href="https://doi.org/10.1016/j.solener.2022.05.012" class="meta-badge">Solar Energy 2022</a> <a href="https://doi.org/10.3390/app15052843" class="meta-badge">Applied Sciences 2025</a> <a href="https://doi.org/10.3390/app16104676" class="meta-badge">Applied Sciences 2026</a></p>
+</div>
+</section>
+<section id="key-publications-4" class="level5">
+<h5 data-anchor-id="key-publications-4">Key publications</h5>
+<ul>
+<li>An Application of Different Approaches to Missing Data for Electric Load Forecasting by Using an Advanced Gene Expression Programming Algorithm. <em>Advances in Engineering Research</em>, Nova Science Publishers, 2021.</li>
+<li>A State-of-the-Art Review of Artificial Intelligence Techniques for Short-Term Electric Load Forecasting. <em>IYCE2017</em>, 2017. <a href="https://doi.org/10.1109/IYCE.2017.8003734">doi</a></li>
+<li>Interpretation of Error Calculation Methods in the Context of Energy Forecasting. <em>SDEWES2017</em>, 2017.</li>
+</ul>
+</section>
+</section>
+</div>
+<div id="chp" class="theme-section">
+<section id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120696e647573747279203e7d7d-cogeneration-and-energy-efficiency" class="level3">
+<h3 data-anchor-id="b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20666120696e647573747279203e7d7d-cogeneration-and-energy-efficiency"><i class="fa-solid fa-industry" aria-label="industry"></i> Cogeneration and Energy Efficiency</h3>
+<p>Dr Zor’s earlier research, starting with his MSc thesis, developed a software tool to determine the optimal capacity of gas engine-driven cogeneration and trigeneration plants for unlicensed electricity generation, with a case study for a university hospital. Related work covered the payback analysis of energy efficiency measures and low-cost intelligent devices for measuring energy use in buildings.</p>
+<section id="key-publications-5" class="level5">
+<h5 data-anchor-id="key-publications-5">Key publications</h5>
+<ul>
+<li>A Simple Methodology for Capacity Sizing of Cogeneration and Trigeneration Plants in Hospitals: A Case Study for a University Hospital. <em>Journal of Renewable and Sustainable Energy</em>, 2015. <a href="https://doi.org/10.1063/1.4930064">doi</a></li>
+<li>Calculating Payback Periods for Energy Efficiency Improvement Applications at a University Hospital. <em>Cukurova University Journal of the Faculty of Engineering and Architecture</em>, 2015. <a href="https://doi.org/10.21605/cukurovaummfd.242803">doi</a></li>
+<li>Enhancement of a Low-Cost Intelligent Device for Improving Energy Efficiency in Buildings. <em>Communications Faculty of Sciences University of Ankara Series A2–A3</em>, 2018. <a href="https://doi.org/10.1501/commua1-2_0000000118">doi</a></li>
+</ul>
+</section>
+<section id="related-projects-3" class="level5">
+<h5 data-anchor-id="related-projects-3">Related projects</h5>
+<div class="badge-row">
+<p><a href="./projects.html" class="meta-badge">TÜBİTAK 3001: Cogeneration capacity rating software (2014–2015)</a> <a href="./projects.html" class="meta-badge">Cogeneration capacity rating (2014–2015)</a></p>
+</div>
+</section>
+</section>
+</div>
+<div class="text-center" style="margin-top: 1.75rem;">
+<p><a href="./publications.html" class="btn btn-outline-dark">All publications →</a> &nbsp; <a href="./projects.html" class="btn btn-outline-dark">All projects →</a> &nbsp; <a href="./students.html" class="btn btn-outline-dark">Students →</a></p>
+</div>
+</section>
+</div>
+
+
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/www\.kasimzor\.com\.tr");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>Kasım Zor © 2026</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

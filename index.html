@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Assoc. Prof.&nbsp;Kasım Zor (Çukurova University) develops data-driven forecasting methods for electrical energy and power systems using machine learning.">
 
 <title>Assoc. Prof.&nbsp;Kasım ZOR</title>
 <style>
@@ -36,6 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./images/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -77,6 +79,18 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Kasım Zor – Associate Professor">
+<meta property="og:description" content="Assoc. Prof.&nbsp;Kasım Zor (Çukurova University) develops data-driven forecasting methods for electrical energy and power systems using machine learning.">
+<meta property="og:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta property="og:site_name" content="Assoc. Prof.&nbsp;Kasım ZOR">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Kasım Zor – Associate Professor">
+<meta name="twitter:description" content="Assoc. Prof.&nbsp;Kasım Zor (Çukurova University) develops data-driven forecasting methods for electrical energy and power systems using machine learning.">
+<meta name="twitter:image" content="https://www.kasimzor.com.tr/images/og-card.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -105,6 +119,10 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">About</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="./research.html"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="./cv.html"> 
 <span class="menu-text">CV</span></a>
   </li>  
@@ -128,23 +146,23 @@ ul.task-list li input[type="checkbox"] {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="https://scholar.google.com.tr/citations?user=Nj0KwMMAAAAJ"> 
-<span class="menu-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i></span></a>
+<span class="menu-text"><i class="ai  ai-google-scholar" aria-label="google-scholar"></i><span class="visually-hidden">Google Scholar</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://www.scopus.com/authid/detail.uri?authorId=56818910100"> 
-<span class="menu-text"><i class="ai  ai-scopus" aria-label="scopus"></i></span></a>
+<span class="menu-text"><i class="ai  ai-scopus" aria-label="scopus"></i><span class="visually-hidden">Scopus</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://orcid.org/0000-0001-6443-114X"> 
-<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i></span></a>
+<span class="menu-text"><i class="ai  ai-orcid" aria-label="orcid"></i><span class="visually-hidden">ORCID</span></span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="https://publons.com/researcher/F-4743-2018"> 
-<span class="menu-text"><i class="ai  ai-clarivate" aria-label="clarivate"></i></span></a>
+    <a class="nav-link" href="https://www.webofscience.com/wos/author/rid/F-4743-2018"> 
+<span class="menu-text"><i class="ai  ai-clarivate" aria-label="clarivate"></i><span class="visually-hidden">Web of Science</span></span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="https://www.researchgate.net/profile/Kasim_Zor"> 
-<span class="menu-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i></span></a>
+<span class="menu-text"><i class="ai  ai-researchgate" aria-label="researchgate"></i><span class="visually-hidden">ResearchGate</span></span></a>
   </li>  
   <li class="nav-item compact">
     <a class="nav-link" href="https://www.linkedin.com/in/kasimzor/"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
@@ -171,7 +189,7 @@ ul.task-list li input[type="checkbox"] {
 
 <style>
 .home-profile-wrapper {
-  max-width: 720px;
+  max-width: 760px;
   margin: 0 auto;
 }
 .home-profile-header {
@@ -195,40 +213,156 @@ ul.task-list li input[type="checkbox"] {
   text-align: justify;
   color: #212529;
 }
+
+/* Sayılarla özet */
+.home-stats {
+  margin: 1.75rem 0;
+}
+.home-stats > p {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin: 0;
+}
+.home-stats a {
+  display: block;
+  text-decoration: none;
+  background-color: #f2f7f4;
+  border-radius: 8px;
+  padding: 0.9rem 0.5rem;
+  text-align: center;
+  color: #1f2d3d;
+  transition: background-color 0.2s ease;
+}
+.home-stats a:hover {
+  background-color: #e3eee7;
+}
+.home-stats .stat-number {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #225B34;
+}
+.home-stats .stat-label {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  line-height: 1.3;
+}
+
+/* Aday öğrenci kutusu */
+.home-callout {
+  background-color: #fffbea;
+  border-left: 4px solid #D4AF37;
+  border-radius: 0 8px 8px 0;
+  padding: 1rem 1.25rem;
+  margin: 0 0 2rem 0;
+  font-size: 0.98rem;
+  text-align: justify;
+  line-height: 1.65;
+}
+.home-callout p {
+  margin-bottom: 0.6rem;
+}
+.home-callout p:last-child {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+/* Haberler */
+.home-news h4 {
+  color: #225B34;
+  border-bottom: 2px solid #225B34;
+  padding-bottom: 0.35rem;
+  margin-bottom: 1rem;
+}
+.home-news h5 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #4a5d50;
+  margin: 1.1rem 0 0.4rem 0;
+}
+.home-news ul {
+  padding-left: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+.home-news li {
+  margin-bottom: 0.45rem;
+  line-height: 1.6;
+  text-align: justify;
+}
+
 .home-profile-action {
   text-align: center;
   margin-top: 1.75rem;
 }
+
 @media (max-width: 576px) {
   .home-profile-bio {
-    text-align: left;
     font-size: 0.98rem;
+  }
+  /* Dar ekranda iki yana yaslı metinde büyük boşluk oluşmasın diye heceleme */
+  .home-profile-bio,
+  .home-callout,
+  .home-news li {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  .home-stats > p {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 </style>
 <div class="profile-card">
 <div class="home-profile-wrapper">
 <div class="home-profile-header">
-<p><img src="images/profil.jpg" class="img-fluid"></p>
+<p><img src="images/profil.jpg" class="img-fluid" alt="Portrait of Kasım Zor"></p>
 <section id="kasım-zor" class="level3">
 <h3 data-anchor-id="kasım-zor">Kasım Zor</h3>
 <p><strong>Associate Professor</strong><br> <span style="font-size: 0.95rem; color: #555;">Electrical and Electronic Engineer, PhD</span></p>
 </section>
 </div>
 <div class="home-profile-bio">
-<div style="text-align: justify;">
-<p>Dr Kasım Zor is an Associate Professor in the Department of Artificial Intelligence and Machine Learning at Çukurova University and a Visiting Associate Professor in the Department of Electrical and Electronic Engineering at AAT Science and Technology University.</p>
-<p>His work is positioned at the intersection of electrical energy and power systems, renewable energy systems, and machine learning, with a strong focus on data-driven modelling and forecasting in modern energy infrastructures.</p>
-<p>He is a senior member of the IEEE and a member of the International Institute of Forecasters, and has taken part in funded research projects that apply artificial intelligence and machine learning to problems in electrical energy and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.</p>
+<p>Dr Kasım Zor is an Associate Professor in the Department of Artificial Intelligence and Machine Learning at Çukurova University and a Visiting Associate Professor in the Department of Electrical and Electronic Engineering at Adana Alparslan Türkeş Science and Technology University.</p>
+<p>He develops data-driven forecasting methods for power and energy systems, from building, prosumer and electric vehicle charging loads to hydro, geothermal and solar generation, with a focus on interpretable machine learning and evolutionary methods such as gene expression programming.</p>
+<p>He is a Senior Member of the IEEE and a member of the International Institute of Forecasters, and has led three funded research projects as principal investigator.</p>
 </div>
+<div class="home-stats">
+<p><a href="./publications.html"><span class="stat-number">17</span><span class="stat-label">Journal articles</span></a> <a href="./publications.html"><span class="stat-number">37</span><span class="stat-label">Conference papers</span></a> <a href="./publications.html"><span class="stat-number">2</span><span class="stat-label">Book chapters</span></a> <a href="./projects.html"><span class="stat-number">3</span><span class="stat-label">Projects as PI</span></a></p>
+</div>
+<div class="home-callout">
+<p><strong>Prospective students:</strong> Dr Zor welcomes motivated MSc and PhD candidates interested in Forecasting &amp; Analytics, Artificial Intelligence &amp; Machine Learning, and Electrical Energy &amp; Power Systems.</p>
+<p><a href="./students.html#apply">Research topics, requirements and how to apply →</a></p>
+</div>
+<section id="recent-news" class="level4 home-news">
+<h4 data-anchor-id="recent-news">Recent News</h4>
+<section id="section" class="level5">
+<h5 data-anchor-id="section">2026</h5>
+<ul>
+<li>Elevated to <strong>IEEE Senior Member</strong>.</li>
+<li>MSc student A. S. Yoruk received the <strong>Muhammad H. Rashid Best Student Paper Award in Power Systems</strong> at GPECOM2026 (Naples, Italy) for the paper on explainable machine learning for distribution transformer load ratio forecasting.</li>
+<li>New article in <em>Scientific Reports</em> on machine learning estimation of prosumer net metering (<a href="https://doi.org/10.1038/s41598-026-71068-2">doi</a>).</li>
+<li>New review in <em>Energies</em> on machine learning-based electricity theft detection in smart grids (<a href="https://doi.org/10.3390/en19235974">doi</a>).</li>
+<li>New book chapter in <em>Engineering Applications of AI for Demand Forecasting</em>, CRC Press (<a href="https://doi.org/10.1201/9781003541875-11">doi</a>).</li>
+<li>Erasmus+ staff mobility visit to the Technical University of Denmark (DTU).</li>
+</ul>
+</section>
+<section id="section-1" class="level5">
+<h5 data-anchor-id="section-1">2025</h5>
+<ul>
+<li>Recognised as an <strong>Exceptional Reviewer</strong> by <em>IEEE Access</em>.</li>
+</ul>
+<p><a href="./publications.html">All publications →</a></p>
+</section>
+</section>
 <div class="home-profile-action">
-<p><a href="./about.html" class="btn btn-outline-dark">Read More</a></p>
+<p><a href="./about.html" class="btn btn-outline-dark">Read More</a> &nbsp; <a href="KasimZorLaTeX.pdf" class="btn btn-outline-dark">Download CV</a></p>
 </div>
 </div>
 </div>
 
 
-</div>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
