@@ -262,3 +262,18 @@ table th:nth-child(3), table td:nth-child(3) {
 @media (max-width: 575.98px) {
   .navbar-brand .navbar-title { font-size: 1rem; }
 }
+
+/* Mobil: uzun DOI bağlantıları ve geniş tablolar ekrandan taşmasın */
+main a {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 576px) {
+  main table.table-striped {
+    font-size: 0.82rem;
+  }
+  main table.table-striped th,
+  main table.table-striped td {
+    padding: 0.35rem 0.3rem;
+    overflow-wrap: anywhere;
+  }
+}

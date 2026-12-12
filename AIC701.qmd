@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "AIC701 Special Area Course"
+description: "AIC701 Special Area Course for MSc students supervised by Assoc. Prof. Kasım Zor at Çukurova University."
 page-layout: article
 ---
 

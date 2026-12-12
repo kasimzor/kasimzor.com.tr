@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "EEE483 Introduction to Energy Analytics"
+description: "EEE483 Introduction to Energy Analytics (Adana Alparslan Türkeş Science and Technology University): course information, lecture notes, exams and announcements."
 page-layout: article
 ---
 

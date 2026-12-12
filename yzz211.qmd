@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "YZZ211 Introduction to Data Mining"
+description: "YZZ211 Introduction to Data Mining (Çukurova University): course information, lecture notes and exams."
 page-layout: article
 ---
 

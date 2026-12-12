@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "YZZ201 Differential Equations"
+description: "YZZ201 Differential Equations (Çukurova University): course information, lecture notes, homework and exams."
 page-layout: article
 ---
 

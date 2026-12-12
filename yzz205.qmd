@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "YZZ205 Probability and Statistics"
+description: "YZZ205 Probability and Statistics (Çukurova University): course information, lecture notes, homework and exams."
 page-layout: article
 ---
 

@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "Contact"
+description: "Office location, campus map and contact details of Assoc. Prof. Kasım Zor at Çukurova University, Adana."
 page-layout: article
 anchor-sections: false
 ---

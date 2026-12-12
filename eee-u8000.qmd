@@ -1,6 +1,7 @@
 ---
 title: ""
 pagetitle: "EEE-U8000 Special Area Course"
+description: "EEE-U8000 Special Area Course for PhD students supervised by Assoc. Prof. Kasım Zor at Adana Alparslan Türkeş Science and Technology University."
 page-layout: article
 ---
 
