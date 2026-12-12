@@ -1,6 +1,7 @@
 ---
 title: ""
 page-layout: article
+anchor-sections: false
 ---
 
 ::::: profile-card

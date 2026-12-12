@@ -1,36 +1,85 @@
 ---
-title: "Courses"
+title: ""
 page-layout: article
+anchor-sections: false
 ---
 
+<style>
+.courses-wrapper {
+  max-width: 580px;
+  margin: 0 auto;
+  text-align: center;
+}
+.dept-notes {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: left;
+  background-color: #f2f7f4;
+  border-left: 4px solid #1b4d3e;
+  padding: 0.85rem 1.1rem;
+  margin: 1rem 0 1.75rem 0;
+  border-radius: 0 6px 6px 0;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #1f2d3d;
+}
+.courses-wrapper table {
+  display: table !important;
+  width: 100% !important;
+  margin: 0 auto 1.5rem auto !important;
+  border-collapse: collapse;
+}
+.courses-wrapper th,
+.courses-wrapper td {
+  text-align: center !important;
+  padding: 0.5rem 0.75rem !important;
+}
+.courses-wrapper th:first-child,
+.courses-wrapper td:first-child {
+  width: 30%;
+}
+</style>
+
 ::: {.profile-card}
-## COURSES {.text-center}
+::: {.courses-wrapper}
+
+## COURSES
+
+::: {.dept-notes}
+**Course Prefixes:**<br>
+**YZZ:** Department of Artificial Intelligence and Machine Learning<br>
+**EEE:** Department of Electrical and Electronic Engineering<br>
+**OMY:** Department of Automotive Engineering
+:::
 
 ### Undergraduate Courses
 
-| Code | Course Name | Code | Course Name |
-| :--- | :--- | :--- | :--- |
-| **YZZ201** | [Differential Equations](yzz201.qmd) | **YZZ210** | Artificial Intelligence Systems |
-| **YZZ205** | [Probability and Statistics](yzz205.qmd) | **YZZ208** | Signals and Systems |
-| **YZZ211** | [Introduction to Data Mining](yzz211.qmd) | **OMY104** | Temel Elektrik ve Elektronik |
-| **EEE483** | [Introduction to Energy Analytics](eee483.qmd) | **EEE356** | Data Analytics |
-
-<br>
+| Code | Course Name |
+| :---: | :---: |
+| **YZZ201** | [Differential Equations](yzz201.qmd) |
+| **YZZ205** | [Probability and Statistics](yzz205.qmd) |
+| **YZZ208** | Signals and Systems |
+| **YZZ210** | Artificial Intelligence Systems |
+| **YZZ211** | [Introduction to Data Mining](yzz211.qmd) |
+| **EEE483** | [Introduction to Energy Analytics](eee483.qmd) |
+| **OMY104** | Temel Elektrik ve Elektronik |
 
 ### Master's Courses
 
-| Code | Course Name | Code | Course Name |
-| :--- | :--- | :--- | :--- |
-| **AIC701** | [Special Area Course](AIC701.qmd) | **AIE507** | Applied Machine Learning |
-| **AIE505** | Applied Deep Learning | **AIE504** | Applied Data Mining |
-| **AIE511** | Big Data Analytics | **AIE517** | Time Series Analysis and Forecasting |
-
-<br>
+| Code | Course Name |
+| :---: | :---: |
+| **AIC701** | [Special Area Course](AIC701.qmd) |
+| **AIE504** | Applied Data Mining |
+| **AIE505** | Applied Deep Learning |
+| **AIE507** | Applied Machine Learning |
+| **AIE511** | Big Data Analytics |
+| **AIE517** | Time Series Analysis and Forecasting |
 
 ### Doctoral Courses
 
 | Code | Course Name |
-| :--- | :--- |
+| :---: | :---: |
 | **EEE-U8000** | [Special Area Course](eee-u8000.qmd) |
 
+:::
 :::

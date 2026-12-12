@@ -88,6 +88,23 @@ There will be no paper-based final exam in the scope of this course. Each studen
 | 9 | Ali Osman EROĞLU | Kadıncık HPP | TFT, XGBoost, and SARIMAX |
 | 10 | Yüksel GÖZÜGÜZEL | Gökçedağ WPP *(Probabilistic)* | Quantile Regression, LSTM Networks, and CNN-GRU Networks |
 | 11 | Eymen A. ŞAHİN | Karapınar YEKA-1 Meke SPVPP | GBDT, Graph NN, and TCN |
+| 12 | Bengi Can BENGÜL | Bursa CCPP | MLP ANN, Ridge Regression, and Wavelet-ARIMA |
+| 13 | Mustafa Ahmet DEMİR | Berke HPP | KF, GPR, and N-BEATS |
+| 14 | Yiğit SOYAKIN | Yedigöze HPP | SVM (Linear Kernel), Bi-GRU Networks, and ETS |
+| 15 | Eren KUTLU | Tufanbeyli TPP | Elman RNN, Extra Trees, and Seasonal Naive |
+| 16 | Alperen DERDİYOK | Elbistan A TPP | MLP ANN, AdaBoost, and MARS |
+| 17 | Kadir ÖNÜL | Soma WPP *(Probabilistic)* | Conformal Prediction, DeepAR, and Gradient Boosting |
+| 18 | Halil ARSLAN | ITC Antalya LFGPP | ESN, Decision Tree, and Holt-Winters |
+| 19 | Bedran Miraç KAYA | Balıkesir WPP *(Probabilistic)* | Bayesian NN, Quantile Random Forest, and N-HiTS |
+| 20 | Bora AKTEN | Atatürk HPP | 1D-CNN-LSTM, Elastic Net, and TBATS |
+| 21 | İbrahim Talha GÜL | Gülpınar WPP *(Probabilistic)* | MC Dropout LSTM, GBDT, and Gaussian Mixture Model |
+| 22 | Gökalp EKE | Belen WPP *(Probabilistic)* | MDN, LightGBM (Quantile), and Informer |
+| 23 | Cem SONDUR | Çatalağzı TPP | NARX ANN, Lasso Regression, and Bagging Regressor |
+| 24 | Akın GEÇER | Karakaya Diyarbakır HPP | Attention-LSTM, Cubist, and VAR |
+
+
+
+
 
 : {.striped .hover}
 

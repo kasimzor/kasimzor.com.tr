@@ -129,3 +129,24 @@ table th:nth-child(3), table td:nth-child(3) {
   padding-left: 16px;
 }
 
+.pub-list ol {
+  list-style: none;
+  counter-reset: pub-num;
+  padding-left: 2.8em;
+}
+
+.pub-list ol > li {
+  counter-increment: pub-num;
+  position: relative;
+  margin-bottom: 0.65em;
+}
+
+.pub-list ol > li::before {
+  content: "[" counter(pub-num) "]";
+  position: absolute;
+  left: -2.8em;
+  width: 2.5em;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+

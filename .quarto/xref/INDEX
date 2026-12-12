@@ -24,7 +24,8 @@
     "about.html": "5f8a669d"
   },
   "cv.qmd": {
-    "cv.html": "c13b193c"
+    "cv.html": "c13b193c",
+    "cv.tex": "071f2b70"
   },
   "yzz205.qmd": {
     "yzz205.html": "5633f3d8"
@@ -37,5 +38,8 @@
   },
   "AIC701.qmd": {
     "AIC701.html": "8000bd3c"
+  },
+  "cv-old.qmd": {
+    "cv-old.html": "04d43387"
   }
 }

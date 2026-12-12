@@ -1,61 +1,104 @@
 ---
 title: ""
 page-layout: article
+anchor-sections: false
 ---
 
+<style>
+.contact-wrapper {
+  max-width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+.office-card {
+  background-color: #f8faf9;
+  border-top: 4px solid #1b4d3e;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 1.25rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.office-card h4 {
+  color: #1b4d3e;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+.office-address {
+  line-height: 1.7;
+  color: #1f2d3d;
+  margin-bottom: 1.25rem;
+}
+.map-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+.email-box {
+  display: inline-block;
+  background-color: #e6efe9;
+  color: #1b4d3e;
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+.campus-map {
+  width: 100%;
+  max-width: 680px;
+  margin: 0 auto;
+}
+.campus-map iframe {
+  width: 100%;
+  height: 420px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+</style>
+
+
 ::: {.profile-card}
-## CONTACT INFORMATION {.text-center}
+::: {.contact-wrapper}
 
-:::: {.columns style="align-items: center; margin-top: 25px;"}
+## CONTACT INFORMATION
 
-::: {.column width="60%" style="padding-right: 25px; text-align: left;"}
-
+::: {.office-card}
 #### Dr Zor's Office (Room Number: Z-2)
 
-<p style="text-align: left; line-height: 1.65;">
-<strong>Department of Artificial Intelligence and Machine Learning</strong><br>
+::: {.office-address}
+**Department of Artificial Intelligence and Machine Learning**<br>
 Ground Floor, Annex Building, Faculty of Arts and Sciences<br>
 Çukurova University<br>
 Balcalı Mah. Mithat Özsan Bul., 01330, Sarıçam, Adana, TÜRKİYE
-</p>
-
-::: {style="margin-top: 12px; margin-bottom: 20px; text-align: left;"}
-[Apple Maps](https://apple.com){.btn .btn-outline-dark .btn-sm style="margin-right: 5px;" target="_blank"}
-[Google Maps](https://google.com){.btn .btn-outline-dark .btn-sm style="margin-right: 5px;" target="_blank"}
-[Yandex Maps](https://yandex.com.tr){.btn .btn-outline-dark .btn-sm target="_blank"}
 :::
 
-<p style="text-align: left;">
-<strong>E-mail:</strong> <code>kzor</code> <em>at</em> <code>cu</code> <em>dot</em> <code>edu</code> <em>dot</em> <code>tr</code>
-</p>
+::: {.map-buttons}
+[Apple Maps](https://maps.apple/p/7QKDF83.A3oYiu){.btn .btn-outline-dark .btn-sm target="_blank"}
+[Google Maps](https://maps.app.goo.gl/tVzmCKnFQkLXRNsM8){.btn .btn-outline-dark .btn-sm target="_blank"}
+[Yandex Maps](https://yandex.com.tr/maps/11501/adana/?ll=35.352722%2C37.060067&mode=search&sll=35.352359%2C37.060240&text=37.060240%2C35.352359&z=17.7){.btn .btn-outline-dark .btn-sm target="_blank"}
+:::
 
----
+::: {.email-box}
+**E-mail:** `kzor` *at* `cu` *dot* `edu` *dot* `tr`
+:::
+:::
 
-#### Send a Message
-
+::: {.campus-map}
 ```{=html}
-<form action="https://formsubmit.co" method="POST" style="margin-top: 15px;">
-  <div style="margin-bottom: 12px;">
-    <input type="text" name="name" placeholder="Name *" required style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;">
-  </div>
-  <div style="margin-bottom: 12px;">
-    <input type="email" name="email" placeholder="Email *" required style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;">
-  </div>
-  <div style="margin-bottom: 12px;">
-    <input type="text" name="subject" placeholder="Subject" style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;">
-  </div>
-  <div style="margin-bottom: 15px;">
-    <textarea name="message" rows="4" placeholder="Message *" required style="width: 100%; padding: 10px; border: 1px solid #C5D9CC; border-radius: 6px;"></textarea>
-  </div>
-  <button type="submit" class="btn btn-outline-dark" style="width: 100%; padding: 10px;">Send</button>
-</form>
+<iframe id="gmap-sat" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade" title="Dr Zor's Office Location"></iframe>
+<script>
+  (function() {
+    const p1 = "maps";
+    const p2 = "google";
+    const p3 = "com";
+    const params = "?q=37.060240,35.352359&t=k&z=17&ie=UTF8&iwloc=&output=embed";
+    document.getElementById("gmap-sat").src = "https://" + p1 + "." + p2 + "." + p3 + "/maps" + params;
+  })();
+</script>
 ```
-
 :::
 
-::: {.column width="40%" style="text-align: center; padding-left: 15px;"}
-![](images/yzmo.png){width="100%" style="max-width: 340px; border-radius: 10px; box-shadow: 0 4px 12px rgba(0,0,0,0.08);"}
 :::
-
-::::
 :::
