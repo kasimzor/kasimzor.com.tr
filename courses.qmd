@@ -1,5 +1,7 @@
 ---
 title: ""
+pagetitle: "Courses"
+description: "Courses taught by Assoc. Prof. Kasım Zor at Çukurova University and Adana Alparslan Türkeş Science and Technology University, with lecture notes, homework and teaching history."
 page-layout: article
 anchor-sections: false
 ---
@@ -38,6 +40,66 @@ anchor-sections: false
 .courses-wrapper td:first-child {
   width: 30%;
 }
+.teaching-history {
+  max-width: 820px;
+  margin: 2.5rem auto 0 auto;
+  text-align: left;
+}
+.teaching-history summary {
+  cursor: pointer;
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #1b4d3e;
+  padding: 0.75rem 1rem;
+  background-color: #f2f7f4;
+  border-radius: 8px;
+  list-style-position: inside;
+}
+.teaching-history details[open] summary {
+  margin-bottom: 1rem;
+}
+.teaching-history h4 {
+  color: #225B34;
+  font-size: 1.1rem;
+  margin: 1.5rem 0 0.6rem 0;
+}
+.teaching-history h5 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4a5d50;
+  margin: 1rem 0 0.4rem 0;
+}
+.teaching-history table {
+  width: 100%;
+  font-size: 0.92rem;
+  margin-bottom: 0.75rem;
+}
+.teaching-history th,
+.teaching-history td {
+  text-align: left !important;
+  padding: 0.4rem 0.6rem !important;
+}
+.teaching-history th:nth-child(3),
+.teaching-history td:nth-child(3) {
+  border-left: none !important;
+}
+.teaching-history col {
+  width: auto !important;
+}
+.teaching-history td:first-child {
+  white-space: nowrap;
+  width: 7.5rem;
+}
+.teaching-history td:nth-child(3) {
+  white-space: nowrap;
+}
+@media (max-width: 576px) {
+  .teaching-history table { font-size: 0.82rem; }
+  .teaching-history td:first-child { width: auto; }
+  .teaching-history td:nth-child(3) { white-space: normal; }
+}
 </style>
 
 ::: {.profile-card}
@@ -49,7 +111,8 @@ anchor-sections: false
 **Course Prefixes:**<br>
 **YZZ:** Department of Artificial Intelligence and Machine Learning<br>
 **EEE:** Department of Electrical and Electronic Engineering<br>
-**OMY:** Department of Automotive Engineering
+**OMY:** Department of Automotive Engineering<br>
+**ESE:** Department of Energy Systems Engineering
 :::
 
 ### Undergraduate Courses
@@ -81,5 +144,74 @@ anchor-sections: false
 | :---: | :---: |
 | **EEE-U8000** | [Special Area Course](eee-u8000.qmd) |
 
+*Prospective MSc and PhD students: see the [Students](students.qmd#apply) page.*
+
+:::
+
+::: {.teaching-history}
+<details>
+<summary>Teaching History, 2020–2026 (38 courses)</summary>
+
+#### Çukurova University
+
+| Code | Course | Terms Taught |
+| :--- | :--- | :--- |
+| **YZZ201** | Differential Equations | Autumn 2026 |
+| **YZZ205** | Probability and Statistics | Autumn 2026 |
+| **YZZ211** | Introduction to Data Mining | Autumn 2026 |
+| **EEE113** | Introduction to Electrical Engineering | Autumn 2023, Autumn 2024, Autumn 2025 |
+| **EEE203** | Complex Calculus | Autumn 2025 |
+| **OMY104** | Temel Elektrik ve Elektronik | Spring 2026 |
+
+#### Adana Alparslan Türkeş Science and Technology University
+
+##### Undergraduate
+
+| Code | Course | Terms Taught |
+| :--- | :--- | :--- |
+| **EEE105** | Introduction to Computer Programming I | Autumn 2020 |
+| **EEE110** | Computer Programming | Spring 2020 – Spring 2026 (7 terms) |
+| **EEE208** | Circuit Theory II | Spring 2023 |
+| **EEE222** | Electrical Circuits Lab II | Spring 2023 |
+| **EEE225** | Engineering Mathematics I | Autumn 2021, Autumn 2022 |
+| **EEE356** | Data Analytics | Spring 2021 – Spring 2026 (5 terms) |
+| **EEE407** | Renewable Energy | Spring 2020 – Autumn 2025 (7 terms) |
+| **EEE423** | Embedded Systems | Autumn 2023, Spring 2024 |
+| **EEE435** | Machine Learning | Spring 2025 |
+| **EEE453** | Electrical Transmission and Distribution | Spring 2020, Spring 2022 |
+| **EEE480** | Graduation Project | Spring 2020, Spring 2022 |
+| **EEE481** | Graduation Project I | Autumn 2021, Autumn 2023, Spring 2024 |
+| **EEE482** | Graduation Project II | Spring 2024 |
+| **EEE483** | Introduction to Energy Analytics | Spring 2022, Spring 2024, Autumn 2026 |
+| **EEE497** | Graduation Project I | Autumn 2024, Autumn 2025, Spring 2026 |
+| **EEE498** | Graduation Project II | Spring 2025 |
+| **ESE208** | Circuit Theory II | Spring 2023 |
+| **ESE222** | Electrical Circuits Lab II | Spring 2023 |
+| **ESE305** | Energy Transmission and Distribution | Autumn 2022 |
+| **ESE313** | Energy Efficiency | Autumn 2022 |
+
+##### Master's
+
+| Code | Course | Terms Taught |
+| :--- | :--- | :--- |
+| **EEE7019** | Pattern Recognition | Spring 2026 |
+| **EEE7195** | Python for Data Science | Autumn 2021 – Autumn 2025 (6 terms) |
+| **EEE7196** | Sustainable Energy | Autumn 2021 – Spring 2024 (4 terms) |
+| **EEE7199** | Energy Analytics | Autumn 2022 – Autumn 2025 (4 terms) |
+| **EEE7200** | CCHP Systems | Spring 2023 – Spring 2026 (4 terms) |
+| **EEE-U7000** | Special Area Course | Autumn 2021 – Spring 2026 (10 terms) |
+
+##### Doctoral
+
+| Code | Course | Terms Taught |
+| :--- | :--- | :--- |
+| **EEE8025** | Statistical Machine Learning | Spring 2025, Autumn 2025 |
+| **EEE8182** | Electric Load Forecasting | Spring 2023 |
+| **EEE8183** | Energy Informatics | Autumn 2022, Spring 2023, Spring 2024 |
+| **EEE8188** | Renewables in Electricity Markets | Autumn 2024 |
+| **EEE8189** | Digitalisation of Energy Systems | Autumn 2023, Autumn 2024 |
+| **EEE-U8000** | Special Area Course | Autumn 2024 – Autumn 2026 (5 terms) |
+
+</details>
 :::
 :::

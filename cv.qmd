@@ -1,5 +1,7 @@
 ---
 title: ""
+pagetitle: "CV"
+description: "Curriculum vitae of Assoc. Prof. Kasım Zor (PDF)."
 page-layout: article
 anchor-sections: false
 ---
@@ -7,15 +9,19 @@ anchor-sections: false
 :::: profile-card
 ## CURRICULUM VITAE {.text-center}
 
-[Download CV (PDF)](KasimZorLaTeX.pdf){.btn .btn-outline-dark style="margin-top: 15px;" download="Kasim_Zor_CV.pdf"}
+::: {.text-center}
+[Download CV (PDF)](KasimZorLaTeX.pdf){.btn .btn-outline-dark style="margin-top: 15px;" download="Kasim_Zor_CV.pdf"} &nbsp; [Open in New Tab](KasimZorLaTeX.pdf){.btn .btn-outline-dark style="margin-top: 15px;" target="_blank"}
+:::
 
-::: {.text-center style="margin-top: 20px;"}
-<iframe src="KasimZorLaTeX.pdf" width="100%" height="850px" style="border: 2px solid #225B34; border-radius: 8px;">
+::: {.d-none .d-md-block .text-center style="margin-top: 20px;"}
+<iframe src="KasimZorLaTeX.pdf" title="Curriculum vitae of Kasım Zor (PDF)" width="100%" height="850px" style="border: 2px solid #225B34; border-radius: 8px;">
 
-Tarayıcınız PDF görüntülemeyi desteklemiyor. <a href="KasimZorLaTeX.pdf">CV'yi buradan indirebilirsiniz.</a>
+Your browser cannot display PDF files. <a href="KasimZorLaTeX.pdf">Download the CV here.</a>
 
 </iframe>
+:::
 
-
+::: {.d-md-none .text-center style="margin-top: 20px; color: #4a5d50; font-size: 0.95rem;"}
+On phones and small tablets, please use the buttons above to download the CV or open it in your browser's PDF viewer.
 :::
 ::::

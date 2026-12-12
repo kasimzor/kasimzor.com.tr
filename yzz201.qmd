@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "YZZ201 Differential Equations"
 page-layout: article
 ---
 

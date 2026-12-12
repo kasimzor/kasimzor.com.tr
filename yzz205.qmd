@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "YZZ205 Probability and Statistics"
 page-layout: article
 ---
 

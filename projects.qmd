@@ -1,5 +1,7 @@
 ---
 title: ""
+pagetitle: "Projects"
+description: "Funded research projects of Assoc. Prof. Kasım Zor, including TÜBİTAK and university projects on forecasting and machine learning for power systems."
 page-layout: article
 anchor-sections: false
 ---
@@ -62,6 +64,17 @@ anchor-sections: false
   background-color: #fef9c3;
   color: #854d0e;
 }
+.project-links {
+  margin-top: 0.75rem;
+  padding-top: 0.6rem;
+  border-top: 1px dashed #cfdcd3;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #334155;
+}
+.project-links p {
+  margin-bottom: 0;
+}
 </style>
 
 ::: {.profile-card}
@@ -82,6 +95,9 @@ Python for Power System Analysis (open-source energy system modelling)
 [Western Asia Coordinator]{.meta-badge}
 [2021–2022]{.meta-badge .period}
 :::
+::: {.project-links}
+[Research theme: Renewable Generation Forecasting →](research.qmd#renewables) &nbsp;·&nbsp; [PyPSA-Earth on GitHub →](https://github.com/pypsa-meets-earth/pypsa-earth)
+:::
 :::
 
 ### TÜBİTAK Projects
@@ -97,6 +113,10 @@ TÜBİTAK 3001, Grant No. 113E769
 [Scholar]{.meta-badge}
 [2014–2015]{.meta-badge .period}
 [₺32,764.77 (≈ €11,300)]{.meta-badge .budget}
+:::
+::: {.project-links}
+[Research theme: Cogeneration and Energy Efficiency →](research.qmd#chp)<br>
+Related publications: "Developing a Software Program to Determine the Optimal Capacity Rating of Gas Engine Based Cogeneration and Trigeneration Plants for Unlicensed Generation of Electricity," *SDEWES2015*; "A Simple Methodology for Capacity Sizing of Cogeneration and Trigeneration Plants in Hospitals," *Journal of Renewable and Sustainable Energy*, 2015 ([doi](https://doi.org/10.1063/1.4930064))
 :::
 :::
 
@@ -114,6 +134,10 @@ Adana Alparslan Türkeş Science and Technology University, Grant No. 24103005
 [2024–2025]{.meta-badge .period}
 [₺65,000.00 (≈ €1,860)]{.meta-badge .budget}
 :::
+::: {.project-links}
+[Research theme: Electricity Demand Forecasting →](research.qmd#demand)<br>
+Related publications: "Very Short-Term Prosumer Electric Load Forecasting Using Deep Learning-Based Techniques," *IYCE2024* ([doi](https://doi.org/10.1109/IYCE60333.2024.10634913)); "Very Short-Term Prosumer Electric Load Forecasting Using Machine Learning-Based Algorithms," *Sigma Journal of Engineering and Natural Sciences* (in press)
+:::
 :::
 
 ::: {.project-item}
@@ -127,6 +151,9 @@ Adana Alparslan Türkeş Science and Technology University, Grant No. 21103013
 [Principal Investigator]{.meta-badge}
 [2021–2024]{.meta-badge .period}
 [₺20,000.00 (≈ €1,950)]{.meta-badge .budget}
+:::
+::: {.project-links}
+[Research theme: Distribution Grid Analytics →](research.qmd#grid)
 :::
 :::
 
@@ -142,6 +169,10 @@ Adana Alparslan Türkeş Science and Technology University, Grant No. 19103012
 [2019–2021]{.meta-badge .period}
 [₺25,000.00 (≈ €3,920)]{.meta-badge .budget}
 :::
+::: {.project-links}
+[Research theme: Distribution Grid Analytics →](research.qmd#grid)<br>
+Related publication: "Short-Term Nonindustrial Reactive Power Forecasting," *CYSENI2021*
+:::
 :::
 
 ::: {.project-item}
@@ -155,6 +186,9 @@ Electric Demand Prediction: Data Acquisition, Implementation of ANN and User Int
 [Researcher]{.meta-badge}
 [2017–2019]{.meta-badge .period}
 [₺25,990.07 (≈ €6,430)]{.meta-badge .budget}
+:::
+::: {.project-links}
+[Research theme: Electricity Demand Forecasting →](research.qmd#demand)
 :::
 :::
 
@@ -170,6 +204,10 @@ Very Short-Term Forecasting of a Household Electrical Energy Consumption
 [2017–2018]{.meta-badge .period}
 [₺11,999.99 (≈ €2,970)]{.meta-badge .budget}
 :::
+::: {.project-links}
+[Research theme: Electricity Demand Forecasting →](research.qmd#demand)<br>
+Related publication: "Very Short-Term Electrical Energy Consumption Forecasting of a Household for the Integration of Smart Grids," *ECSEE2018*
+:::
 :::
 
 ::: {.project-item}
@@ -183,6 +221,10 @@ Developing a Software Program to Determine the Optimum Capacity Rating of Cogene
 [Researcher]{.meta-badge}
 [2014–2015]{.meta-badge .period}
 [₺5,948.01 (≈ €2,050)]{.meta-badge .budget}
+:::
+::: {.project-links}
+[Research theme: Cogeneration and Energy Efficiency →](research.qmd#chp)<br>
+Related output: Dr Zor's MSc thesis (2015) and the SDEWES2015 paper listed under the TÜBİTAK project above
 :::
 :::
 

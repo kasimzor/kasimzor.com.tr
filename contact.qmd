@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "Contact"
 page-layout: article
 anchor-sections: false
 ---

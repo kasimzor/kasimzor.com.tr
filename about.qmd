@@ -1,21 +1,246 @@
 ---
 title: ""
+pagetitle: "About"
+description: "Biography of Assoc. Prof. Kasım Zor: academic positions, administrative roles, education, honours and awards, international experience, professional service and memberships."
 page-layout: article
 anchor-sections: false
 ---
 
-::::: profile-card
+<style>
+.about-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.about-bio p {
+  font-size: 1.03em;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+/* Bölümlere atlama satırı */
+.about-jump {
+  text-align: center;
+  font-size: 0.92rem;
+  margin: 1.5rem 0 0.5rem 0;
+  line-height: 2;
+}
+.about-jump p {
+  text-align: center !important;
+}
+
+/* Bölüm başlıkları */
+.about-wrapper h3 {
+  color: #1b4d3e;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #1b4d3e;
+  padding-bottom: 0.4rem;
+  margin-top: 2.25rem;
+  margin-bottom: 0.9rem;
+  text-align: left;
+  scroll-margin-top: 90px;
+}
+.about-wrapper h5 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #4a5d50;
+  margin: 1.1rem 0 0.3rem 0;
+  text-align: left;
+}
+
+/* Yıl | açıklama satırları */
+.cv-list ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0.5rem;
+}
+.cv-list li {
+  text-align: left;
+  display: grid;
+  grid-template-columns: 8.5rem 1fr;
+  column-gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid #e6efe9;
+  line-height: 1.6;
+}
+.cv-list li:last-child {
+  border-bottom: none;
+}
+.cv-year {
+  text-align: left;
+  font-weight: 600;
+  color: #225B34;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cv-text {
+  text-align: justify;
+}
+.cv-note {
+  display: block;
+  font-size: 0.9rem;
+  color: #4a5d50;
+  margin-top: 0.15rem;
+}
+.about-footnote {
+  font-size: 0.85rem;
+  color: #4a5d50;
+  margin-top: 0.4rem;
+}
+.about-footnote p {
+  text-align: left !important;
+}
+
+@media (max-width: 576px) {
+  .about-bio p {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+  .cv-list li {
+    grid-template-columns: 1fr;
+    row-gap: 0.1rem;
+  }
+  .cv-text {
+    text-align: left;
+  }
+}
+</style>
+
+::: {.profile-card}
+::: {.about-wrapper}
+
 ## ABOUT {.text-center}
 
-::: {style="font-size: 1.03em; line-height: 1.8; text-align: justify; margin-top: 20px;"}
-Dr Kasım Zor is an Associate Professor in the Department of Artificial Intelligence and Machine Learning at Çukurova University and a Visiting Associate Professor in the Department of Electrical and Electronic Engineering at AAT Science and Technology University. His work is positioned at the intersection of electrical energy and power systems, renewable energy systems, and machine learning, with a strong focus on data-driven modelling and forecasting in modern energy infrastructures.
+::: {.about-bio}
+Dr Kasım Zor is an Associate Professor in the Department of Artificial Intelligence and Machine Learning at Çukurova University and a Visiting Associate Professor in the Department of Electrical and Electronic Engineering at Adana Alparslan Türkeş Science and Technology University. His work is positioned at the intersection of electrical energy and power systems, renewable energy systems, and machine learning, with a strong focus on data-driven modelling and forecasting in modern energy infrastructures.
 
 He has authored and co-authored journal articles, conference papers, and book chapters on the application of advanced statistical and machine learning methods to problems in power and energy systems, including demand forecasting and the integration of renewable resources. He has international experience as an Erasmus exchange student in Electrical Engineering at Linköping University and through Erasmus+ staff mobility programmes at the University of Strathclyde, Aalborg University, and the Technical University of Denmark, and regularly participates in international conferences and activities in forecasting and energy systems.
 
-Earlier in his career, he served as an officer in the Military Engineering Branch of the Turkish Land Forces after completing his training at Konya Air Defence School. Before his current academic appointments, he worked as an electrical maintenance engineer in the Energy Division of Sanko Textile and as a service and commissioning engineer at Rolls-Royce Solutions Energy, Marine, and Defence Inc., followed by research assistant and assistant professor positions at both AAT Science and Technology University and Çukurova University.
+While completing his undergraduate studies, he worked as a student electrical engineer at Atabar Engineering Consultancy. After completing his training at Konya Air Defence School, he served as a reserve officer (Air Defence Lieutenant) and electrical engineer in the Turkish Armed Forces. Before his current academic appointments, he worked as an electrical maintenance engineer in the Energy Division of Sanko Textile and as a service and commissioning engineer at Rolls-Royce Solutions Energy, Marine, and Defence Inc., followed by research assistant and assistant professor positions at both Adana Alparslan Türkeş Science and Technology University and Çukurova University.
 
-He is a senior member of the IEEE and a member of the International Institute of Forecasters, and has taken part in funded research projects that apply artificial intelligence and machine learning to problems in electrical energy and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.
+He is a Senior Member of the IEEE and a member of the International Institute of Forecasters. He has led three funded research projects as principal investigator and taken part in several others that apply artificial intelligence and machine learning to problems in electrical energy and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.
 :::
 
+::: {.about-jump}
+[Positions](#positions) &nbsp;·&nbsp; [Administrative&nbsp;Roles](#admin) &nbsp;·&nbsp; [Education](#education) &nbsp;·&nbsp; [Honours&nbsp;and&nbsp;Awards](#awards) &nbsp;·&nbsp; [International&nbsp;Experience](#international) &nbsp;·&nbsp; [Professional&nbsp;Service](#service) &nbsp;·&nbsp; [Memberships](#memberships) &nbsp;·&nbsp; [Training](#training)
+:::
 
-:::::
+### Academic Positions {#positions}
+
+##### Çukurova University
+
+::: {.cv-list}
+- [2026–Present]{.cv-year} [Associate Professor, Department of Artificial Intelligence and Machine Learning, Faculty of Arts and Sciences]{.cv-text}
+- [2023–2026]{.cv-year} [Visiting Assistant Professor, Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+- [2013–2017]{.cv-year} [FDP Research Assistant (Secondment), Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+:::
+
+##### Adana Alparslan Türkeş Science and Technology University
+
+::: {.cv-list}
+- [2026–Present]{.cv-year} [Visiting Associate Professor, Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+- [2026]{.cv-year} [Associate Professor, Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+- [2021–2026]{.cv-year} [Assistant Professor, Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+- [2013–2021]{.cv-year} [FDP Research Assistant, Department of Electrical and Electronic Engineering, Faculty of Engineering]{.cv-text}
+:::
+
+::: {.about-footnote}
+FDP: Faculty Development Programme (ÖYP), a doctoral fellowship of the Council of Higher Education (YÖK).
+:::
+
+### Administrative Roles {#admin}
+
+##### Çukurova University
+
+::: {.cv-list}
+- [2026–Present]{.cv-year} [Member of the Faculty Executive Board, Faculty of Arts and Sciences]{.cv-text}
+- [2026–Present]{.cv-year} [Deputy Head of Department, Department of Artificial Intelligence and Machine Learning]{.cv-text}
+- [2026–Present]{.cv-year} [Department Erasmus Coordinator, Department of Artificial Intelligence and Machine Learning]{.cv-text}
+- [2026–Present]{.cv-year} [ECTS and Information Package Coordinator, Department of Artificial Intelligence and Machine Learning]{.cv-text}
+:::
+
+##### Adana Alparslan Türkeş Science and Technology University
+
+::: {.cv-list}
+- [2025–2026]{.cv-year} [Department Bologna Coordinator, Department of Electrical and Electronic Engineering]{.cv-text}
+- [2024–2026]{.cv-year} [Deputy Head of Department, Department of Electrical and Electronic Engineering]{.cv-text}
+:::
+
+### Education {#education}
+
+::: {.cv-list}
+- [2015–2019]{.cv-year} [PhD in Electrical and Electronic Engineering, Çukurova University [Thesis: Research and Application of Real-Time Short-Term Electrical Energy Consumption Forecasting Using Artificial Intelligence-Based Techniques]{.cv-note}]{.cv-text}
+- [2012–2015]{.cv-year} [MSc in Electrical and Electronic Engineering, Çukurova University [Thesis: Developing a Software Program to Determine the Optimal Capacity Rating of Cogeneration and Trigeneration Plants Driven by Gas Engines for Unlicensed Generation of Electricity]{.cv-note}]{.cv-text}
+- [2004–2010]{.cv-year} [BSc in Electrical and Electronic Engineering, Çukurova University]{.cv-text}
+- [2007–2008]{.cv-year} [Erasmus Exchange Student, Department of Electrical Engineering, Linköping University, Sweden]{.cv-text}
+:::
+
+### Honours and Awards {#awards}
+
+::: {.cv-list}
+- [2026]{.cv-year} [Senior Member Grade, IEEE]{.cv-text}
+- [2026]{.cv-year} [TÜBİTAK UBYT Publication Incentive Award, *Scientific Reports* (approved)]{.cv-text}
+- [2026]{.cv-year} [TÜBİTAK UBYT Publication Incentive Award, *e-Prime*]{.cv-text}
+- [2025]{.cv-year} [Exceptional Reviewer, *IEEE Access*]{.cv-text}
+- [2023]{.cv-year} [TÜBİTAK UBYT Publication Incentive Award, *Resources Policy*]{.cv-text}
+- [2022]{.cv-year} [TÜBİTAK UBYT Publication Incentive Award, *Solar Energy*]{.cv-text}
+- [2018]{.cv-year} [Best Paper Award (co-authored paper), 2nd International Conference on Theoretical and Applied Computer Science and Engineering (ICTACSE2018), Istanbul]{.cv-text}
+- [2013–2019]{.cv-year} [FDP Doctoral Fellowship, Council of Higher Education (YÖK)]{.cv-text}
+- [2011]{.cv-year} [ALES Quantitative, ranked 770th of 207,564 candidates (top 0.4%)]{.cv-text}
+- [2006–2007]{.cv-year} [High Honour Student, Çukurova University (Autumn Term, GPA: 3.63/4.00)]{.cv-text}
+:::
+
+::: {.about-footnote}
+TÜBİTAK UBYT: International Scientific Publications Incentive Programme of the Scientific and Technological Research Council of Türkiye. ALES: Academic Personnel and Postgraduate Education Entrance Exam.
+:::
+
+### International Experience {#international}
+
+##### Erasmus+ Staff Mobility
+
+::: {.cv-list}
+- [2026]{.cv-year} [Technical University of Denmark, Denmark [Host: Dr Ercan Avsar · Topic: ML-based forecasting strategies for electric vehicles]{.cv-note}]{.cv-text}
+- [2023]{.cv-year} [Aalborg University, Denmark [Host: Prof. Juan C. Vasquez · Topic: Microgrids]{.cv-note}]{.cv-text}
+- [2018]{.cv-year} [University of Strathclyde, United Kingdom [Host: Prof. Jethro Browell · Topic: Electric load forecasting]{.cv-note}]{.cv-text}
+:::
+
+##### TÜBİTAK 2224-A Grants for Participation in Scientific Meetings Abroad
+
+::: {.cv-list}
+- [2025]{.cv-year} [IEEE 7th Global Power, Energy and Communication Conference (GPECOM2025), Bochum, Germany]{.cv-text}
+- [2024]{.cv-year} [44th International Symposium on Forecasting (ISF2024), Dijon, France]{.cv-text}
+:::
+
+### Professional Service {#service}
+
+::: {.cv-list}
+- [2025–Present]{.cv-year} [Project Referee, TÜBİTAK Programmes 1501, 1507, 1832 and 2209-A/B]{.cv-text}
+- [2016–Present]{.cv-year} [Journal Reviewer, SCIE/SSCI journals [**IEEE:** IEEE Transactions on Industrial Informatics; IEEE Transactions on Smart Grid; IEEE Transactions on Transportation Electrification; IEEE Access; IEEE Canadian Journal of Electrical and Computer Engineering<br>**IET:** IET Renewable Power Generation; IET Generation, Transmission & Distribution<br>**Elsevier:** Swarm and Evolutionary Computation; Energy Strategy Reviews; Expert Systems with Applications; Engineering Applications of Artificial Intelligence; Sustainable Energy Technologies and Assessments; Computers & Industrial Engineering; Energy and Buildings; Measurement; Computers and Electrical Engineering; Energy Reports; Sustainable Computing: Informatics and Systems<br>**Taylor & Francis:** International Journal of Digital Earth; Journal of Management Analytics; International Journal of Green Energy; Network: Computation in Neural Systems<br>**Wiley:** Journal of Forecasting; International Transactions on Electrical Energy Systems<br>**TÜBİTAK:** Turkish Journal of Electrical Engineering and Computer Sciences]{.cv-note}]{.cv-text}
+- [2013–2026]{.cv-year} [Registered Expert Witness, Adana Regional Court of Appeal]{.cv-text}
+:::
+
+### Memberships {#memberships}
+
+::: {.cv-list}
+- [2008–Present]{.cv-year} [Institute of Electrical and Electronics Engineers (IEEE): Senior Member (2026–Present), Member (2008–2026) [Societies: Power & Energy Society (PES) and Computational Intelligence Society (CIS)]{.cv-note}]{.cv-text}
+- [2024–Present]{.cv-year} [International Institute of Forecasters (IIF): Member [Communities: Early Career Forecasters (ECF) and Section on Water, Energy and Environment (SWEET)]{.cv-note}]{.cv-text}
+- [2010–2021]{.cv-year} [UCTEA Chamber of Electrical Engineers (EMO): Member, Adana Branch]{.cv-text}
+:::
+
+### Training and Certifications {#training}
+
+::: {.cv-list}
+- [2024]{.cv-year} [Demand Forecasting with R, Centre for Marketing Analytics and Forecasting (CMAF), Lancaster University Management School [Instructors: Dr Ivan Svetunkov and Dr Kandrika Pritularga]{.cv-note}]{.cv-text}
+- [2024]{.cv-year} [Bayesian Forecasting, 7th Forecasting Summer School, International Institute of Forecasters, Dijon, France [Instructors: Prof. Francesco Ravazzolo and Dr Magdalena Ivanovska]{.cv-note}]{.cv-text}
+- [2019]{.cv-year} [Expert Witness Basic Training, Chamber of Mechanical Engineers]{.cv-text}
+- [2017]{.cv-year} [High-Voltage Facilities Operational Responsibility Authorisation, Chamber of Electrical Engineers (EMO)]{.cv-text}
+- [2014]{.cv-year} [Solar Expert Photovoltaics, German Solar Energy Society (DGS)]{.cv-text}
+:::
+
+::: {.text-center style="margin-top: 2rem;"}
+[Download CV (PDF)](KasimZorLaTeX.pdf){.btn .btn-outline-dark}
+:::
+
+:::
+:::

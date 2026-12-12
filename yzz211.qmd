@@ -1,5 +1,6 @@
 ---
 title: ""
+pagetitle: "YZZ211 Introduction to Data Mining"
 page-layout: article
 ---
 

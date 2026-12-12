@@ -1,0 +1,238 @@
+---
+title: ""
+pagetitle: "Students"
+description: "MSc and PhD supervision by Assoc. Prof. Kasım Zor: research topics, how to apply, current students and graduates."
+page-layout: article
+anchor-sections: false
+---
+
+<style>
+.students-wrapper {
+  max-width: 860px;
+  margin: 0 auto;
+}
+.students-intro {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  text-align: justify;
+  margin: 1.25rem 0 1.75rem 0;
+}
+.students-wrapper h3 {
+  color: #1b4d3e;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #1b4d3e;
+  padding-bottom: 0.4rem;
+  margin-top: 2.25rem;
+  margin-bottom: 1.1rem;
+  text-align: left;
+  scroll-margin-top: 90px;
+}
+.students-wrapper p,
+.students-wrapper li {
+  text-align: justify;
+  line-height: 1.7;
+}
+.students-wrapper .text-center p {
+  text-align: center;
+}
+
+/* Başvuru kartları (MSc | PhD) */
+.apply-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.apply-card {
+  background-color: #f8faf9;
+  border-top: 4px solid #1b4d3e;
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+  text-align: left;
+}
+.apply-card h4 {
+  font-size: 1.1rem;
+  color: #1b4d3e;
+  margin: 0 0 0.35rem 0;
+}
+.apply-card p {
+  text-align: left;
+  font-size: 0.93rem;
+  margin-bottom: 0.4rem;
+}
+
+/* Son başvuru tarihi kutusu */
+.deadline-box {
+  background-color: #fffbea;
+  border-left: 4px solid #D4AF37;
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1.2rem;
+  margin: 0 0 1.25rem 0;
+}
+.deadline-box p {
+  margin-bottom: 0.35rem;
+}
+.deadline-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* Belge listesi */
+.req-list ol {
+  padding-left: 1.4rem;
+}
+.req-list li {
+  text-align: left;
+  margin-bottom: 0.3rem;
+}
+.req-list ul {
+  margin-top: 0.3rem;
+  font-size: 0.93rem;
+}
+
+/* Öğrenci listeleri */
+.student-list ul {
+  list-style: none;
+  padding-left: 0;
+}
+.student-list li {
+  text-align: left;
+  background-color: #f8faf9;
+  border-left: 4px solid #1b4d3e;
+  border-radius: 0 8px 8px 0;
+  padding: 0.7rem 1rem;
+  margin-bottom: 0.6rem;
+  line-height: 1.55;
+}
+.student-name {
+  font-weight: 700;
+  color: #1f2d3d;
+}
+.thesis-title {
+  display: block;
+  margin: 0.15rem 0 0.35rem 0;
+}
+
+/* Etiketler */
+.meta-badge {
+  display: inline-block;
+  background-color: #e6efe9;
+  color: #1b4d3e;
+  padding: 0.12rem 0.55rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin: 0 0.3rem 0.25rem 0;
+}
+.meta-badge.status {
+  background-color: #eef2f5;
+  color: #334155;
+}
+.meta-badge.award {
+  background-color: #fef9c3;
+  color: #854d0e;
+}
+
+@media (max-width: 768px) {
+  .apply-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 576px) {
+  .students-intro,
+  .students-wrapper p,
+  .students-wrapper li {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
+</style>
+
+::: {.profile-card}
+::: {.students-wrapper}
+
+## STUDENTS {.text-center}
+
+::: {.students-intro}
+Dr Zor supervises MSc and PhD research on forecasting and analytics, artificial intelligence and machine learning, and electrical energy and power systems. Thesis topics build on his [research themes](research.qmd), such as electricity demand forecasting, renewable generation forecasting and distribution grid analytics. Students are encouraged to publish their work in international conferences and journals: 16 of Dr Zor's publications are co-authored with his postgraduate students, and an MSc student's paper received a Best Student Paper Award at GPECOM2026.
+:::
+
+### Prospective Students {#apply}
+
+Dr Zor welcomes motivated MSc and PhD applicants interested in forecasting and analytics, artificial intelligence and machine learning, and electrical energy and power systems.
+
+::: {.apply-grid}
+::: {.apply-card}
+#### MSc
+
+Department of Artificial Intelligence and Machine Learning<br>
+Institute of Natural and Applied Sciences, Çukurova University
+:::
+
+::: {.apply-card}
+#### PhD
+
+Department of Electrical and Electronic Engineering<br>
+Graduate School, Adana Alparslan Türkeş Science and Technology University
+:::
+:::
+
+::: {.deadline-box}
+**Next deadline:** Please send your application to [kzor[at]cu.edu.tr](mailto:kzor@cu.edu.tr) before **1 January 2027**.
+
+Formal admission is made through the official calls of the respective graduate schools.
+:::
+
+::: {.req-list}
+**Please attach the following documents:**
+
+1. A certificate of discharge (for male applicants only)
+2. An up-to-date curriculum vitae
+3. An academic transcript
+4. A motivation letter, prepared as follows:
+    - Language: English
+    - Length: at most 2 pages
+    - Font: Times New Roman or Helvetica, 12 pt
+    - Paragraph alignment: justified; line spacing: 1.5
+    - File format: PDF
+5. ALES result (or equivalent)
+6. YDS result (or equivalent)
+:::
+
+### Current Students
+
+::: {.student-list}
+- [B. A. Atalay]{.student-name} [PhD]{.meta-badge} [Main supervision]{.meta-badge .status}
+  [Basin-Based Hierarchical Hydroelectric Power Forecasting]{.thesis-title}
+  Adana Alparslan Türkeş Science and Technology University
+- [G. G. Tolun]{.student-name} [PhD]{.meta-badge} [Main supervision]{.meta-badge .status}
+  [Short-Term Reactive Power Forecasting Using Artificial Intelligence-Based Techniques]{.thesis-title}
+  Adana Alparslan Türkeş Science and Technology University
+- [O. C. Tolun]{.student-name} [PhD]{.meta-badge} [Co-supervision]{.meta-badge .status}
+  [Electricity Theft Detection in Distribution Systems Using Machine Learning-Based Algorithms]{.thesis-title}
+  Adana Alparslan Türkeş Science and Technology University
+- [A. S. Yoruk]{.student-name} [MSc]{.meta-badge} [Co-supervision]{.meta-badge .status} [Best Student Paper Award, GPECOM2026]{.meta-badge .award}
+  [Explainable Artificial Intelligence-Based Distribution Transformer Load Ratio Forecasting]{.thesis-title}
+  Adana Alparslan Türkeş Science and Technology University
+- [M. Tasgit]{.student-name} [MSc]{.meta-badge} [Co-supervision]{.meta-badge .status}
+  [Forecasting Photovoltaic Power Generation Using Machine Learning-Based Methods]{.thesis-title}
+  Çukurova University
+:::
+
+### Graduates
+
+::: {.student-list}
+- [B. A. Atalay]{.student-name} [MSc, 2024]{.meta-badge} [Main supervision]{.meta-badge .status}
+  [Hydroelectric Power Forecasting via Tree-Based Machine Learning Algorithms]{.thesis-title}
+  Adana Alparslan Türkeş Science and Technology University
+- [E. Abdalla]{.student-name} [MSc, 2023]{.meta-badge} [Co-supervision]{.meta-badge .status}
+  [Deep Learning-Based Daily Solar Irradiation Prediction for Adana Region]{.thesis-title}
+  Çukurova University
+:::
+
+::: {.text-center style="margin-top: 1.75rem;"}
+[Research themes →](research.qmd){.btn .btn-outline-dark} &nbsp; [Publications →](publications.qmd){.btn .btn-outline-dark}
+:::
+
+:::
+:::
