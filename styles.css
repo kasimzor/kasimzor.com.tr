@@ -229,3 +229,15 @@ table th:nth-child(3), table td:nth-child(3) {
   text-align: left;
   font-variant-numeric: tabular-nums;
 }
+
+@media (max-width: 991.98px) {
+  .navbar-collapse .navbar-nav.ms-auto {
+    flex-direction: row !important; flex-wrap: wrap !important; gap: .25rem;
+    margin-top: .75rem; padding-top: .75rem; border-top: 1px solid rgba(255,255,255,.14);
+  }
+  .navbar-collapse .navbar-nav.ms-auto > .nav-item { flex: 0 0 auto !important; }
+  .navbar-collapse .navbar-nav.ms-auto .nav-link { padding: .45rem .65rem !important; font-size: 1.25rem; }
+}
+@media (max-width: 576px) {
+  [style*="justify"] p, [style*="justify"] li { text-align: left !important; }
+}
