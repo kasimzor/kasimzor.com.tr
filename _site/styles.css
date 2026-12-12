@@ -19,7 +19,7 @@ body {
   aspect-ratio: 1000 / 125;
   margin: 0 auto;
   background-image: url("images/banner2.png");
-  background-size: 100% 100%;
+  background-size: contain;
   background-position: center;
   background-repeat: no-repeat;
 }
@@ -35,6 +35,7 @@ body {
 .navbar-brand, .navbar-nav .nav-link {
   color: #FFFFFF !important;
   font-weight: 500;
+  transition: color 0.2s ease, background-color 0.2s ease;
 }
 
 .navbar-nav .nav-link:hover, .navbar-nav .nav-link.active {
@@ -61,6 +62,84 @@ body {
   padding-right: 0 !important;
 }
 
+/* Mobil ve Tablet Menü İyileştirmeleri */
+@media (max-width: 991.98px) {
+  /* Kenarlara yapışmayı önlemek için yatay nefes alma payı */
+  .navbar > .navbar-container,
+  .navbar > .container-fluid {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  /* Hamburger menü butonunu sadeleştirme */
+  .navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    padding: 4px 8px;
+  }
+
+  .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.15rem rgba(230, 200, 110, 0.45) !important;
+  }
+
+  /* Açılır menü alanı düzeni */
+  .navbar-collapse {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    padding-bottom: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  /* Ana menü linkleri (Home, About, CV...) */
+  .navbar-nav:first-child {
+    gap: 0.25rem;
+  }
+
+  .navbar-nav:first-child .nav-link {
+    padding: 0.55rem 0.75rem !important;
+    border-radius: 6px;
+    border-left: 3px solid transparent;
+  }
+
+  .navbar-nav:first-child .nav-link.active {
+    background-color: rgba(230, 200, 110, 0.12);
+    border-left-color: #E6C86E;
+    font-weight: 600;
+  }
+
+  /* Akademik ve sosyal medya ikonlarını yatay satıra alma */
+  .navbar-nav.ms-auto,
+  .navbar-nav:last-child:not(:first-child) {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.9rem 1.15rem;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .navbar-nav.ms-auto .nav-link,
+  .navbar-nav:last-child:not(:first-child) .nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem !important;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: rgba(255, 255, 255, 0.9) !important;
+  }
+
+  .navbar-nav.ms-auto .nav-link:hover,
+  .navbar-nav:last-child:not(:first-child) .nav-link:hover {
+    color: #E6C86E !important;
+    transform: translateY(-1px);
+  }
+
+  .profile-card {
+    padding: 22px;
+  }
+}
 
 /* 3. Sayfa başlıkları ve bağlantılar */
 h1, h2, h3 {
@@ -149,4 +228,3 @@ table th:nth-child(3), table td:nth-child(3) {
   text-align: left;
   font-variant-numeric: tabular-nums;
 }
-
