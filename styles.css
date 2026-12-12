@@ -64,14 +64,12 @@ body {
 
 /* Mobil ve Tablet Menü İyileştirmeleri */
 @media (max-width: 991.98px) {
-  /* Kenarlara yapışmayı önlemek için yatay nefes alma payı */
   .navbar > .navbar-container,
   .navbar > .container-fluid {
     padding-left: 16px !important;
     padding-right: 16px !important;
   }
 
-  /* Hamburger menü butonunu sadeleştirme */
   .navbar-toggler {
     border: 1px solid rgba(255, 255, 255, 0.25) !important;
     padding: 4px 8px;
@@ -81,7 +79,6 @@ body {
     box-shadow: 0 0 0 0.15rem rgba(230, 200, 110, 0.45) !important;
   }
 
-  /* Açılır menü alanı düzeni */
   .navbar-collapse {
     margin-top: 0.75rem;
     padding-top: 0.75rem;
@@ -89,51 +86,55 @@ body {
     border-top: 1px solid rgba(255, 255, 255, 0.14);
   }
 
-  /* Ana menü linkleri (Home, About, CV...) */
-  .navbar-nav:first-child {
-    gap: 0.25rem;
+  /* Navbar listesini flex-wrap yaparak metin linklerini alt alta, ikonları yan yana dizme */
+  .navbar-collapse .navbar-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center;
   }
 
-  .navbar-nav:first-child .nav-link {
+  /* Normal menü linkleri (aria-label olmayanlar) %100 genişlikte alt alta dursun */
+  .navbar-collapse .navbar-nav > .nav-item {
+    flex: 0 0 100%;
+  }
+
+  .navbar-collapse .navbar-nav > .nav-item > .nav-link:not([aria-label]) {
     padding: 0.55rem 0.75rem !important;
     border-radius: 6px;
     border-left: 3px solid transparent;
   }
 
-  .navbar-nav:first-child .nav-link.active {
+  .navbar-collapse .navbar-nav > .nav-item > .nav-link:not([aria-label]).active {
     background-color: rgba(230, 200, 110, 0.12);
     border-left-color: #E6C86E;
     font-weight: 600;
   }
 
-  /* Akademik ve sosyal medya ikonlarını yatay satıra alma */
-  .navbar-nav.ms-auto,
-  .navbar-nav:last-child:not(:first-child) {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.9rem 1.15rem;
-    margin-top: 1rem;
-    padding-top: 1rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  /* aria-label tanımlı tüm sosyal/akademik ikon öğeleri yan yana dizilsin */
+  .navbar-collapse .navbar-nav > .nav-item:has(> .nav-link[aria-label]) {
+    flex: 0 0 auto !important;
+    width: auto !important;
+    margin-top: 0.9rem;
   }
 
-  .navbar-nav.ms-auto .nav-link,
-  .navbar-nav:last-child:not(:first-child) .nav-link {
-    display: inline-flex;
+  /* İlk ikonun öncesine tam satır ayırıcı çizgi ekleme */
+  .navbar-collapse .navbar-nav > .nav-item:has(> .nav-link[aria-label="Google Scholar"]) {
+    position: relative;
+  }
+
+  .navbar-collapse .navbar-nav > .nav-item > .nav-link[aria-label] {
+    display: inline-flex !important;
     align-items: center;
     justify-content: center;
-    padding: 0.35rem !important;
+    padding: 0.45rem 0.65rem !important;
     font-size: 1.25rem;
     line-height: 1;
-    color: rgba(255, 255, 255, 0.9) !important;
+    color: rgba(255, 255, 255, 0.92) !important;
   }
 
-  .navbar-nav.ms-auto .nav-link:hover,
-  .navbar-nav:last-child:not(:first-child) .nav-link:hover {
+  .navbar-collapse .navbar-nav > .nav-item > .nav-link[aria-label]:hover {
     color: #E6C86E !important;
-    transform: translateY(-1px);
   }
 
   .profile-card {
