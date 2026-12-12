@@ -142,7 +142,7 @@ anchor-sections: false
 ::: {.home-profile-wrapper}
 
 ::: {.home-profile-header}
-![](images/profil.jpg){fig-alt="Portrait of Kasım Zor"}
+![](images/profil.jpeg){fig-alt="Portrait of Kasım Zor"}
 
 ### Kasım Zor
 
