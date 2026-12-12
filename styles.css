@@ -242,14 +242,8 @@ table th:nth-child(3), table td:nth-child(3) {
   [style*="justify"] p, [style*="justify"] li { text-align: left !important; }
 }
 
-/* Navbar: Research eklenince menü sığsın (masaüstü) */
+/* Navbar: menü öğeleri, dil düğmesi ve ikonlar 1150 px'lik alana sığsın (masaüstü) */
 @media (min-width: 992px) {
-  .navbar-nav .nav-link {
-    padding-left: 0.5rem !important;
-    padding-right: 0.5rem !important;
-  }
-}
-@media (min-width: 992px) and (max-width: 1199.98px) {
   .navbar-brand .navbar-title { font-size: 1.05rem; }
   .navbar-nav .nav-link {
     padding-left: 0.3rem !important;
@@ -275,5 +269,70 @@ main a {
   main table.table-striped td {
     padding: 0.35rem 0.3rem;
     overflow-wrap: anywhere;
+  }
+}
+
+/* Dil seçici (babelquarto): menünün sonuna al, küçük ve sitenin renklerinde göster */
+.navbar-nav .nav-link .menu-text {
+  white-space: nowrap;
+}
+.navbar-nav .nav-item:has(> #languages-links-parent) {
+  order: 99;
+  display: flex;
+  align-items: center;
+}
+#languages-button {
+  font-size: 0;                 /* dil adını gizle; yerine kısa kod gösterilir */
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #FFFFFF;
+  padding: 0.25rem 0.55rem;
+  margin-left: 0.35rem;
+  line-height: 1;
+}
+#languages-button .bi {
+  font-size: 0.95rem;
+}
+#languages-button::before {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-left: 0.3rem;
+  margin-right: 0.15rem;
+  order: 2;
+}
+#languages-button { display: inline-flex; align-items: center; }
+#languages-button::after { font-size: 0.85rem; order: 3; }
+#languages-button .bi { order: 1; }
+html[lang="en"] #languages-button::before { content: "EN"; }
+html[lang="tr"] #languages-button::before { content: "TR"; }
+html[lang="de"] #languages-button::before { content: "DE"; }
+html[lang="sv"] #languages-button::before { content: "SV"; }
+#languages-button:hover,
+#languages-button:focus,
+#languages-button.show {
+  background-color: transparent;
+  border-color: #E6C86E;
+  color: #E6C86E;
+}
+#languages-links.show {
+  display: flex;
+  flex-direction: column;
+}
+#languages-links .dropdown-item {
+  font-size: 0.92rem;
+  color: #1F2D24;
+}
+#languages-links .dropdown-item:hover,
+#languages-links .dropdown-item:focus {
+  background-color: #F1F6F3;
+  color: #225B34;
+}
+#languages-links li:has(> #language-link-en) { order: 1; }
+#languages-links li:has(> #language-link-tr) { order: 2; }
+#languages-links li:has(> #language-link-de) { order: 3; }
+#languages-links li:has(> #language-link-sv) { order: 4; }
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-item:has(> #languages-links-parent) {
+    padding: 0.4rem 0.75rem;
   }
 }
