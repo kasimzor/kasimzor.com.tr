@@ -60,7 +60,7 @@ Dr Kasım Zor is an Associate Professor in the Department of Artificial Intellig
 
 His work is positioned at the intersection of electrical energy and power systems, renewable energy systems, and machine learning, with a strong focus on data-driven modelling and forecasting in modern energy infrastructures.
 
-He is a senior member of the IEEE and a member of the International Institute of Forecasters, and has taken part in funded research projects that apply artificial intelligence and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.
+He is a senior member of the IEEE and a member of the International Institute of Forecasters, and has taken part in funded research projects that apply artificial intelligence and machine learning to problems in electrical energy and power systems, including forecasting, system monitoring, and the operation and integration of renewable energy sources in modern electric power systems.
 :::
 
 ::: {.home-profile-action}
