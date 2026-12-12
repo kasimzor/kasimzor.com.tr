@@ -52,7 +52,7 @@ page-layout: article
 4. [Association Analysis: Basic Concepts](lecturenotes/AI-C204_Chapter4_Association_Analysis_Basic_Concepts.pdf)
 5. [Clustering Analysis: Basic Concepts](lecturenotes/AI-C204_Chapter5_Cluster_Analysis_Basic_Concepts.pdf)
 6. [Classification: Alternative Techniques](lecturenotes/AI-C204_Chapter6_Classification_Alternative_Techniques.pdf)
-7. [Association Analysis: Advanced Concepts](lecturenotes/AI-C204_Chapter4_Association_Analysis_Advanced_Concepts.pdf)
+7. [Association Analysis: Advanced Concepts](lecturenotes/AI-C204_Chapter7_Association_Analysis_Advanced_Concepts.pdf)
 8. [Cluster Analysis: Additional Issues](lecturenotes/AI-C204_Chapter8_Cluster_Analysis_Additional_Issues.pdf)
 9. [Anomaly Detection](lecturenotes/AI-C204_Chapter9_Anomaly_Detection.pdf)
 10. [Avoiding False Discoveries](lecturenotes/AI-C204_Chapter10_Avoiding_False_Discoveries.pdf)
