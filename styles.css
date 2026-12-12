@@ -70,6 +70,12 @@ body {
     padding-right: 16px !important;
   }
 
+  /* Mobilde unvanın sonunun "..." şeklinde kesilmesini önleme */
+  .navbar-brand {
+    font-size: 1.05rem !important;
+    white-space: nowrap;
+  }
+
   .navbar-toggler {
     border: 1px solid rgba(255, 255, 255, 0.25) !important;
     padding: 4px 8px;
@@ -91,141 +97,23 @@ body {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: wrap !important;
-    align-items: center;
+    align-items: center !important;
+    width: 100% !important;
   }
 
-  /* Normal menü linkleri (aria-label olmayanlar) %100 genişlikte alt alta dursun */
+  /* Ana menü linkleri (ilk 7 öğe: Home ... Contact) %100 genişlikte alt alta dursun */
   .navbar-collapse .navbar-nav > .nav-item {
-    flex: 0 0 100%;
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+    width: 100% !important;
   }
 
-  .navbar-collapse .navbar-nav > .nav-item > .nav-link:not([aria-label]) {
+  .navbar-collapse .navbar-nav > .nav-item:nth-child(-n + 7) > .nav-link {
     padding: 0.55rem 0.75rem !important;
     border-radius: 6px;
     border-left: 3px solid transparent;
   }
 
-  .navbar-collapse .navbar-nav > .nav-item > .nav-link:not([aria-label]).active {
+  .navbar-collapse .navbar-nav > .nav-item:nth-child(-n + 7) > .nav-link.active {
     background-color: rgba(230, 200, 110, 0.12);
-    border-left-color: #E6C86E;
-    font-weight: 600;
-  }
-
-  /* aria-label tanımlı tüm sosyal/akademik ikon öğeleri yan yana dizilsin */
-  .navbar-collapse .navbar-nav > .nav-item:has(> .nav-link[aria-label]) {
-    flex: 0 0 auto !important;
-    width: auto !important;
-    margin-top: 0.9rem;
-  }
-
-  /* İlk ikonun öncesine tam satır ayırıcı çizgi ekleme */
-  .navbar-collapse .navbar-nav > .nav-item:has(> .nav-link[aria-label="Google Scholar"]) {
-    position: relative;
-  }
-
-  .navbar-collapse .navbar-nav > .nav-item > .nav-link[aria-label] {
-    display: inline-flex !important;
-    align-items: center;
-    justify-content: center;
-    padding: 0.45rem 0.65rem !important;
-    font-size: 1.25rem;
-    line-height: 1;
-    color: rgba(255, 255, 255, 0.92) !important;
-  }
-
-  .navbar-collapse .navbar-nav > .nav-item > .nav-link[aria-label]:hover {
-    color: #E6C86E !important;
-  }
-
-  .profile-card {
-    padding: 22px;
-  }
-}
-
-/* 3. Sayfa başlıkları ve bağlantılar */
-h1, h2, h3 {
-  color: #225B34;
-}
-
-a {
-  color: #225B34;
-}
-
-a:hover {
-  color: #143820;
-}
-
-/* 4. "Read More" butonu uyumu */
-.btn-outline-dark {
-  color: #225B34;
-  border-color: #225B34;
-  font-weight: 600;
-}
-
-.btn-outline-dark:hover {
-  background-color: #225B34;
-  color: #FFFFFF;
-}
-
-/* 5. Alt bilgi (Footer) uyumu */
-.nav-footer {
-  background-color: #E3EDE7;
-  color: #225B34;
-  border-top: 1px solid #C5D9CC;
-}
-
-/* Ana sayfa profil kartı tasarımı */
-.profile-card {
-  background-color: #FFFFFF;
-  padding: 35px;
-  border-radius: 12px;
-  box-shadow: 0 4px 16px rgba(34, 91, 52, 0.08);
-  border-top: 4px solid #225B34;
-}
-
-/* İçerik alanını genişleterek sağ ve sol boşlukları azaltma */
-.page-columns {
-  display: block !important;
-  max-width: 1150px;
-  margin: 0 auto;
-  padding: 0 20px;
-}
-
-#quarto-content {
-  max-width: 1150px;
-  margin: 0 auto;
-}
-
-/* Ders tabloları kurumsal yeşil başlık stili */
-table thead th {
-  background-color: #225B34 !important;
-  color: #FFFFFF !important;
-  border-color: #163E23 !important;
-}
-
-/* İkişerli ders tablolarında orta ayırıcı çizgi */
-table th:nth-child(3), table td:nth-child(3) {
-  border-left: 2px solid #225B34;
-  padding-left: 16px;
-}
-
-.pub-list ol {
-  list-style: none;
-  counter-reset: pub-num;
-  padding-left: 2.8em;
-}
-
-.pub-list ol > li {
-  counter-increment: pub-num;
-  position: relative;
-  margin-bottom: 0.65em;
-}
-
-.pub-list ol > li::before {
-  content: "[" counter(pub-num) "]";
-  position: absolute;
-  left: -2.8em;
-  width: 2.5em;
-  text-align: left;
-  font-variant-numeric: tabular-nums;
-}
+    border-left-color: #E6C
